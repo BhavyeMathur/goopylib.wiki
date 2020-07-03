@@ -1,4 +1,4 @@
-# **Home Page**
+# [**Home Page**](https://github.com/BhavyeMathur/goopy/wiki)
 
 # **Documentation**
 
