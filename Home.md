@@ -6,25 +6,25 @@ Anyways, let's get started. This graphics library is object-orientated and is di
 
 ### Primitive Classes
 
-* GraphicsObject - This is a general class for all primitive-objects 
-* Rectangle - This class lets you create, you guessed it, rectangles & squares
-* Oval - A class for creating ellipses
-* Circle - A child class of the oval to create circles
-* Polygon - Create shapes with more vertices!
-* Line - Create Lines!
-* Arc - Create Arcs!
+* [GraphicsObject](https://github.com/BhavyeMathur/goopy/wiki/GraphicsObject:-The-Mother-of-All) - This is a general class for all primitive-objects 
+* [Rectangle]() - This class lets you create, you guessed it, rectangles & squares
+* [Oval]() - A class for creating ellipses
+* [Circle]() - A child class of the oval to create circles
+* [Polygon]() - Create shapes with more vertices!
+* [Line]() - Create Lines!
+* [Arc]() - Create Arcs!
 
-* Image
-* Text
-* Entry
+* [Image]()
+* [Text]()
+* [Entry]()
 
 ### Compound Classes
 
-* Button
-* CheckBox
-* CycleButton
-* RadioButton
-* SlideBar
+* [Button]() - 
+* [CheckBox]() - 
+* [CycleButton]() - 
+* [RadioButton]() - 
+* [SlideBar]() - 
 
 ### Other Classes
 
