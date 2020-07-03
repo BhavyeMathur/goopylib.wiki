@@ -1,8 +1,26 @@
-**Home Page**
+# **Home Page**
 
 # **Documentation**
 
-* Primitive Classes
+## * Primitive Classes
+* Rectangles
+* Circles & Ovals
+* Arcs & Lines
+* Polygons
+* Images
+* Text
+* Entries
 
-* Compound Classes
-* Internal & Other Classes
+## * Compound Classes
+* Buttons
+* Cycle Buttons
+* Radio Buttons
+* Checkboxes
+* Sliders
+
+## * Internal & Other Classes
+
+* GraphicsObject
+* GraphWin
+* Point
+* _BBox, Vector Equations, and Transform
