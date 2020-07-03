@@ -2,7 +2,7 @@
 
 # **Documentation**
 
-## * Primitive Classes
+### Primitive Classes
 * Rectangles
 * Circles & Ovals
 * Arcs & Lines
@@ -11,14 +11,14 @@
 * Text
 * Entries
 
-## * Compound Classes
+### Compound Classes
 * Buttons
 * Cycle Buttons
 * Radio Buttons
 * Checkboxes
 * Sliders
 
-## * Internal & Other Classes
+### Internal & Other Classes
 
 * GraphicsObject
 * GraphWin
