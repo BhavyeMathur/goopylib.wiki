@@ -24,3 +24,9 @@
 * GraphWin
 * Point
 * _BBox, Vector Equations, and Transform
+
+# **New & Planned Features**
+
+# **Installation**
+
+# **Version History**
