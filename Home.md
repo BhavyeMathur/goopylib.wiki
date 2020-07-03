@@ -6,25 +6,24 @@ Anyways, let's get started. This graphics library is object-orientated and is di
 
 ### Primitive Classes
 
-* [GraphicsObject](https://github.com/BhavyeMathur/goopy/wiki/GraphicsObject:-The-Mother-of-All) - This is a general class for all primitive-objects 
-* [Rectangle](https://github.com/BhavyeMathur/goopy/wiki/Rectangles:-Just-2D-Boxes) - This class lets you create, you guessed it, rectangles & squares
-* [Oval](https://github.com/BhavyeMathur/goopy/wiki/The-Circle-&-Oval-Classes) - A class for creating ellipses
-* [Circle](https://github.com/BhavyeMathur/goopy/wiki/The-Circle-&-Oval-Classes) - A child class of the oval to create circles
+* [GraphicsObject](https://github.com/BhavyeMathur/goopy/wiki/GraphicsObject:-The-Mother-of-All) - This is a general class for all primitive-objects.
+* [Rectangle](https://github.com/BhavyeMathur/goopy/wiki/Rectangles:-Just-2D-Boxes) - This class lets you create, you guessed it, rectangles & squares.
+* [Oval](https://github.com/BhavyeMathur/goopy/wiki/The-Circle-&-Oval-Classes) - A class for creating ellipses.
+* [Circle](https://github.com/BhavyeMathur/goopy/wiki/The-Circle-&-Oval-Classes) - A child class of the oval to create circles.
 * [Polygon](https://github.com/BhavyeMathur/goopy/wiki/Need-more-Vertices%3F-Polygons!) - Create shapes with more vertices!
 * [Line](https://github.com/BhavyeMathur/goopy/wiki/Arcs-&-Lines!) - Create Lines!
 * [Arc](https://github.com/BhavyeMathur/goopy/wiki/Arcs-&-Lines!) - Create Arcs!
-
-* [Image](https://github.com/BhavyeMathur/goopy/wiki/The-Image-Class) - 
-* [Text](https://github.com/BhavyeMathur/goopy/wiki/This-is-Text) - 
-* [Entry](https://github.com/BhavyeMathur/goopy/wiki/Entries-for-User-Inputs) - 
+* [Image](https://github.com/BhavyeMathur/goopy/wiki/The-Image-Class) - Built on top of PIL.
+* [Text](https://github.com/BhavyeMathur/goopy/wiki/This-is-Text) - Use this to add text to your application and customize the font, colour, style, and more!
+* [Entry](https://github.com/BhavyeMathur/goopy/wiki/Entries-for-User-Inputs) - Need an input from the user? Use this.
 
 ### Compound Classes
 
-* [Button](https://github.com/BhavyeMathur/goopy/wiki/Push-the-Buttons) - 
-* [CheckBox](https://github.com/BhavyeMathur/goopy/wiki/Checkboxes:-Checks-&-Boxes) - 
-* [CycleButton](https://github.com/BhavyeMathur/goopy/wiki/The-Cycle-Button) - 
-* [RadioButton](https://github.com/BhavyeMathur/goopy/wiki/The-Radio-Button) - 
-* [SlideBar](https://github.com/BhavyeMathur/goopy/wiki/Sliding-the-Bar) - 
+* [Button](https://github.com/BhavyeMathur/goopy/wiki/Push-the-Buttons) - Makes the work of creating and animating a Button easy.
+* [CheckBox](https://github.com/BhavyeMathur/goopy/wiki/Checkboxes:-Checks-&-Boxes) - Adding a settings page? You can add Checkboxes!
+* [CycleButton](https://github.com/BhavyeMathur/goopy/wiki/The-Cycle-Button) - Gives you more than 2 states unlike the Checkboxes.
+* [RadioButton](https://github.com/BhavyeMathur/goopy/wiki/The-Radio-Button) - Perfect for Multiple Choice Selection related functions.
+* [SlideBar](https://github.com/BhavyeMathur/goopy/wiki/Sliding-the-Bar) - Create a modern-looking Slider to take input from the user!
 
 ### Other Classes
 
