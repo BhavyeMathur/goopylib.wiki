@@ -2,7 +2,7 @@
 
 I have tried to make this documentation as comprehensive and easy to understand as I could. If there are any questions, feel free to mail me at the address provided below or post an issue on the issues tab. 
 
-Anyways, let's get started. This graphics library is object-orientated and is divided into these classes: 
+Anyways, let's get started. This graphics library is object-orientated and is divided into the following classes: 
 
 ### Primitive Classes
 
