@@ -29,3 +29,11 @@ Anyways, let's get started. This graphics library is object-orientated and is di
 
 * [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window) - This creates a window for you to draw the other objects on
 * [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!) - This helps position the objects on the window
+
+# Installation
+
+To-Do
+
+# New Features!
+
+To-Do
