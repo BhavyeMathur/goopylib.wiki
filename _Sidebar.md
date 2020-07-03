@@ -3,26 +3,29 @@
 # **Documentation**
 
 ### Primitive Classes
-* Rectangles
-* Circles & Ovals
-* Arcs & Lines
-* Polygons
-* Images
-* Text
-* Entries
+
+* [GraphicsObject](https://github.com/BhavyeMathur/goopy/wiki/GraphicsObject:-The-Mother-of-All)
+* [Rectangle](https://github.com/BhavyeMathur/goopy/wiki/Rectangles:-Just-2D-Boxes)
+* [Oval](https://github.com/BhavyeMathur/goopy/wiki/The-Circle-&-Oval-Classes)
+* [Circle](https://github.com/BhavyeMathur/goopy/wiki/The-Circle-&-Oval-Classes)
+* [Polygon](https://github.com/BhavyeMathur/goopy/wiki/Need-more-Vertices%3F-Polygons!)
+* [Line](https://github.com/BhavyeMathur/goopy/wiki/Arcs-&-Lines!)
+* [Arc](https://github.com/BhavyeMathur/goopy/wiki/Arcs-&-Lines!)
+* [Image](https://github.com/BhavyeMathur/goopy/wiki/The-Image-Class)
+* [Text](https://github.com/BhavyeMathur/goopy/wiki/This-is-Text)
+* [Entry](https://github.com/BhavyeMathur/goopy/wiki/Entries-for-User-Inputs)
 
 ### Compound Classes
-* Buttons
-* Cycle Buttons
-* Radio Buttons
-* Checkboxes
-* Sliders
+* [Button](https://github.com/BhavyeMathur/goopy/wiki/Push-the-Buttons)
+* [CheckBox](https://github.com/BhavyeMathur/goopy/wiki/Checkboxes:-Checks-&-Boxes)
+* [CycleButton](https://github.com/BhavyeMathur/goopy/wiki/The-Cycle-Button)
+* [RadioButton](https://github.com/BhavyeMathur/goopy/wiki/The-Radio-Button)
+* [SlideBar](https://github.com/BhavyeMathur/goopy/wiki/Sliding-the-Bar)
 
 ### Internal & Other Classes
 
-* GraphicsObject
-* GraphWin
-* Point
+* [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window)
+* [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!)
 * _BBox, Vector Equations, and Transform
 
 # **New & Planned Features**
