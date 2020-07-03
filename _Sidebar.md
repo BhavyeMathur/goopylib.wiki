@@ -26,7 +26,7 @@
 
 * [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window)
 * [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!)
-* _BBox, Vector Equations, and Transform
+* [Internal Classes]
 
 # **New & Planned Features**
 
