@@ -4,18 +4,15 @@ I have tried to make this documentation as comprehensive and easy to understand 
 
 Anyways, let's get started. This graphics library is object-orientated and is divided into these classes: 
 
-* GraphWin - This creates a window for you to draw the other objects on
-* Point - This helps position the objects on the window
-
 ### Primitive Classes
 
 * GraphicsObject - This is a general class for all primitive-objects 
-* Rectangle
-* Oval
-* Circle
-* Line
-* Arc
-* Polygon
+* Rectangle - This class lets you create, you guessed it, rectangles & squares
+* Oval - A class for creating ellipses
+* Circle - A child class of the oval to create circles
+* Polygon - Create shapes with more vertices!
+* Line - Create Lines!
+* Arc - Create Arcs!
 
 * Image
 * Text
@@ -28,3 +25,8 @@ Anyways, let's get started. This graphics library is object-orientated and is di
 * CycleButton
 * RadioButton
 * SlideBar
+
+### Other Classes
+
+* GraphWin - This creates a window for you to draw the other objects on
+* Point - This helps position the objects on the window
