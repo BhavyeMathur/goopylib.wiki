@@ -1,1 +1,1 @@
-Goopy Wiki
+# Documentation
