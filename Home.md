@@ -30,6 +30,14 @@ Anyways, let's get started. This graphics library is object-orientated and is di
 * [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window) - This creates a window for you to draw the other objects on
 * [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!) - This helps position the objects on the window
 
+But, it is not limited to just this. This next part might not be for everyone, but if you ever require vector graphic functions or easing for your animations, Goopy provides mathematical functions for help with animations and vector graphics:
+
+### Mathematical Functions
+
+* [Easing Functions]
+* [Bezier Curves & Related]
+* [B-Splines]
+
 # Installation
 
 To-Do
