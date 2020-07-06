@@ -1,4 +1,26 @@
-The Goopy library currently supports all the cursors supported by Tkinter and does not support custom cursors. Here is a list of Cursors with their thumbnails:
+The Goopy library currently supports all the cursors supported by Tkinter and does not support custom cursors. 
+
+To use these cursors on a graphics object, simply type the name (string given next to the thumbnails) of the cursor into the cursor parameter of the graphic object (detailed more in the GraphicsObject Wiki):
+
+```python
+from goopy.objects.Rectangle import Rectangle
+from goopy.GraphWin import GraphWin
+from goopy.Point import Point
+
+window = GraphWin(title="Cursor Example", width=600, height=600, autoflush=False)
+
+rect = Rectangle(Point(100, 100), Point(500, 500), cursor="select").draw(window)
+
+while True:
+    window.update_win()
+
+```
+
+This code makes the cursor change to the select hand whenever you hover over the rectangle and back to an arrow when you don't.
+
+![Code Output](https://github.com/BhavyeMathur/goopy/blob/master/Documentation/CursorThumbnails/CursorExample.png)
+
+Here is a list of Cursors with their thumbnails:
 
 <br>
 
