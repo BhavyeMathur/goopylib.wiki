@@ -2,6 +2,8 @@
 
 I have tried to make this documentation as comprehensive and easy to understand as I could. If there are any questions, feel free to mail me at the address provided below or post an issue on the issues tab. 
 
+## Graphics Objects
+
 Anyways, let's get started. This graphics library is object-orientated and is divided into the following classes: 
 
 ### Primitive Classes
@@ -32,11 +34,15 @@ Anyways, let's get started. This graphics library is object-orientated and is di
 
 But, it is not limited to just this. This next part might not be for everyone, but if you ever require vector graphic functions or easing for your animations, Goopy provides mathematical functions for help with animations and vector graphics:
 
-### Mathematical Functions
+## Mathematical Functions
 
 * [Easing Functions]
 * [Bezier Curves & Related]
 * [B-Splines]
+
+### Lists of Objects: 
+
+* [Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
 
 # Installation
 
