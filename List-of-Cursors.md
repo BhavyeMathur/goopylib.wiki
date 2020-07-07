@@ -16,7 +16,9 @@ while True:
 
 ```
 
-This code makes the cursor change to the select hand whenever you hover over the rectangle and back to an arrow when you don't.
+This code makes the cursor change to the select hand whenever you hover over the rectangle and back to an arrow when you don't. The arrow is the default cursors. 
+
+Goopy also has some cursors that change automatically, take this for example: 
 
 ![Code Output](https://github.com/BhavyeMathur/goopy/blob/master/Documentation/CursorThumbnails/CursorExample.png)
 
