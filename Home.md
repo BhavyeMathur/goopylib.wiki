@@ -4,7 +4,11 @@ I have tried to make this documentation as comprehensive and easy to understand 
 
 ## Graphics Objects
 
-Anyways, let's get started. This graphics library is object-orientated and is divided into the following classes: 
+Anyways, let's get started. This graphics library is object-orientated and is divided into the classes linked to below. I categorize these classes into 3 sections: Primitive, Compound, and Other. Primitive classes are the most basic classes; all the compound classes require them to work. These would include the most basic geometrical shapes like Polygons & Ellipses and slightly more complex widgets and objects such as Images & Entries. 
+
+The Compound classes, as their name suggest, are made from 1 or more Primitive class. Take Buttons - you can make a button from any Primitive class. Do you want to make a polygon a button? a circle? an image? go ahead. Similarly, for classes like the Checkbox & Radiobuttons, you can either supply a Primitive object and create a Checkbox or Radiobutton out of them... or you could also supply a Button!
+
+The other classes aren't exactly Graphics Objects, they just sort of help with creating the Graphics Objects. This would include the GraphWin which helps you draw objects on top, or the Point class which helps you position objects. 
 
 ### Primitive Classes
 
@@ -42,7 +46,7 @@ But, it is not limited to just this. This next part might not be for everyone, b
 
 ### Lists of Objects: 
 
-* [Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
+* [Mouse Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
 * [Colours](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Colours)
 
 # Installation
