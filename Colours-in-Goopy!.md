@@ -220,4 +220,8 @@ Just to get you started, here is a list of predefined colours in Goopy with thei
 
 ![Turquoise Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Turquoises.png)
 
+#### Greens
+
+![Olive Greens](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/OliveGreens.png)
+
 
