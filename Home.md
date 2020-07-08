@@ -27,7 +27,7 @@ The other classes aren't exactly Graphics Objects, they just sort of help with c
 
 * [Button](https://github.com/BhavyeMathur/goopy/wiki/Push-the-Buttons) - Makes the work of creating and animating a Button easy.
 * [CheckBox](https://github.com/BhavyeMathur/goopy/wiki/Checkboxes:-Checks-&-Boxes) - Adding a settings page? You can add Checkboxes!
-* [CycleButton](https://github.com/BhavyeMathur/goopy/wiki/The-Cycle-Button) - Gives you more than 2 states unlike the Checkboxes.
+* [CycleButton](https://github.com/BhavyeMathur/goopy/wiki/The-Cycle-Button) - Unlike the Checkbox, These give you more than 2 states.
 * [RadioButton](https://github.com/BhavyeMathur/goopy/wiki/The-Radio-Button) - Perfect for Multiple Choice Selection related functions.
 * [SlideBar](https://github.com/BhavyeMathur/goopy/wiki/Sliding-the-Bar) - Create a modern-looking Slider to take input from the user!
 
@@ -38,7 +38,7 @@ The other classes aren't exactly Graphics Objects, they just sort of help with c
 
 ## Lists of Objects: 
 
-There are a lot of options that you can specify in Goopy and so, to make it easier for everyone to get an idea of what they are, here is a list:
+There are a lot of options that you can specify in Goopy and so, to make it easier for everyone to get an idea of what they are, here are some lists:
 
 * [Mouse Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
 * [Colours](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Colours)
