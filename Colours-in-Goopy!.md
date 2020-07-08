@@ -56,9 +56,9 @@ rand_greyscale = RandomGreyscale(start=100, end=200)  # You can also supply only
 
 # another example
 
-rand_colour = RandomColourRGB(red=70) # This will randomize only the blue & green values
+rand_colour = RandomColourRGB(red=70) # This will randomize only the blue & green values and keep red at 70
 # or 
-rand_colour = RandomColourRGB(blue=60, green=100)  # This will randomize only the red value
+rand_colour = RandomColourRGB(blue=60, green=100)  # This will randomize only the red value while keeping blue=60, and green=100
 ```
 
 You could do the very same with CMYK & Hex colours too:
