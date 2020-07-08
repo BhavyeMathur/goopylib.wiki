@@ -206,7 +206,9 @@ Just to get you started, here is a list of predefined colours in Goopy with thei
 
 ![Red & Pink Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/RedPinks.png)
 
-#### Oranges
+#### Oranges & Browns
 
 ![Orange Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Oranges.png)
+
+![Brown Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Browns.png)
 
