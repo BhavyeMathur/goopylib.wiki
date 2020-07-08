@@ -194,3 +194,11 @@ You can also use certain Python functions & operators: ```abs(), bool(), bytes()
 
 Just to get you started, here is a list of predefined colours in Goopy with their names. If you want to help out Goopy by defining more colours for others to use, download the ```colour.py``` file and find the location where all the colours are defined (line 343), and add your colours!
 
+#### Blacks, Greys, & Whites
+
+![Grey Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Greys.png)
+
+#### Blue Greys
+
+![Blue-Grey Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/BlueGreys.png)
+
