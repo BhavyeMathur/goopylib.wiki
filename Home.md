@@ -36,13 +36,14 @@ But, it is not limited to just this. This next part might not be for everyone, b
 
 ## Mathematical Functions
 
-* [Easing Functions]
-* [Bezier Curves & Related]
-* [B-Splines]
+* [Easing Functions](https://github.com/BhavyeMathur/goopylib/wiki/Easing-Functions)
+* [Bezier Curves & Related](https://github.com/BhavyeMathur/goopylib/wiki/Bezier-Curve-Function)
+* [B-Splines](https://github.com/BhavyeMathur/goopylib/wiki/B-Spline-Curves)
 
 ### Lists of Objects: 
 
 * [Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
+* [Colours](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Colours)
 
 # Installation
 
