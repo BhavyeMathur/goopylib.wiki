@@ -5,7 +5,7 @@ Goopy takes a large turn from libraries like Tkinter where the colour 'green' re
 ***
 ## Colour Functions
 
-Whenever I used Goopy for a project, I made sure to add good-looking colours to the colours.py file. Let's see how to make this simple program which I used for taking images of colours with text on them for this very Wiki:
+Whenever I used Goopy for a project, I made sure to add good-looking colours to the colours.py file. Let's take a look at this simple program which I used for taking images of colours with text on them for this very Wiki:
 
 ```python
 from goopylib.objects.imports import *
