@@ -202,3 +202,7 @@ Just to get you started, here is a list of predefined colours in Goopy with thei
 
 ![Blue-Grey Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/BlueGreys.png)
 
+#### Reds & Pinks
+
+![Red & Pink Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Reds.png)
+
