@@ -212,3 +212,7 @@ Just to get you started, here is a list of predefined colours in Goopy with thei
 
 ![Brown Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Browns.png)
 
+#### Yellows
+
+![Yellow Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Yellows.png)
+
