@@ -97,7 +97,7 @@ This code outputs:
 
 ![1-D Colour Gradient Example](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/1D-ColourGradient.png)
 
-Here, we can see that the ColourGradient() function takes 3 inputs: ```start_colour``` which defaults to white if nothing is provided, ```end_colour``` which defaults to black if nothing is provided and ```divisions``` which defaults to 10. The Colour Gradient is formed smoothly between the start & end colours with ```divisions``` number of divisions. 
+Here, we can see that the ```ColourGradient()``` function takes 3 inputs: ```start_colour``` which defaults to white if nothing is provided, ```end_colour``` which defaults to black if nothing is provided and ```divisions``` which defaults to 10. The Colour Gradient is formed smoothly between the start & end colours with ```divisions``` number of divisions. In this case, we have just created multiple colour gradients and filled rectangles with them.
 
 Now look at this 2D Gradient where we have reduced the size of the rectangles so that they are barely visible as singular rectangles:
 
