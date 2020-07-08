@@ -2,6 +2,8 @@ Colour is something that is very important to make a good looking application an
 
 Goopy takes a large turn from libraries like Tkinter where the colour 'green' refers to the highly saturated ![rgb(0, 255, 0)](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/00ff00.png) or red being ![rgb(255, 0, 0)](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/ff0000.png). In truth, these colours look horrible and are very rarely useful while making applications.
 
+## Colour Functions
+
 Whenever I used Goopy for a project, I made sure to add good-looking colours to the colours.py file. Let's see how to make this simple program which I used for taking images of colours with text on them for this very Wiki:
 
 ```python
@@ -34,3 +36,7 @@ rand_colour = RandomColour()
 # or
 rand_greyscale = RandomGreyscale()  # Gives a random grey colour
 ```
+
+## Maths with Colours
+
+## A List of Colours
