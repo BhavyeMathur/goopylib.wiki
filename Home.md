@@ -36,18 +36,20 @@ The other classes aren't exactly Graphics Objects, they just sort of help with c
 * [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window) - This creates a window for you to draw the other objects on
 * [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!) - This helps position the objects on the window
 
-But, it is not limited to just this. This next part might not be for everyone, but if you ever require vector graphic functions or easing for your animations, Goopy provides mathematical functions for help with animations and vector graphics:
+### Lists of Objects: 
+
+There are a lot of options that you can specify in Goopy and so, to make it easier for everyone to get an idea of what they are, here is a list:
+
+* [Mouse Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
+* [Colours](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Colours)
+
+But, Goop is not limited to just this. This next part might not be for everyone, but if you ever require vector graphic functions or easing for your animations, Goopy provides mathematical functions for help with animations and vector graphics:
 
 ## Mathematical Functions
 
 * [Easing Functions](https://github.com/BhavyeMathur/goopylib/wiki/Easing-Functions)
 * [Bezier Curves & Related](https://github.com/BhavyeMathur/goopylib/wiki/Bezier-Curve-Function)
 * [B-Splines](https://github.com/BhavyeMathur/goopylib/wiki/B-Spline-Curves)
-
-### Lists of Objects: 
-
-* [Mouse Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
-* [Colours](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Colours)
 
 # Installation
 
