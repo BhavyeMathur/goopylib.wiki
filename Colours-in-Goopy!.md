@@ -225,6 +225,8 @@ Just to get you started, here is a list of predefined colours in Goopy with thei
 
 #### Greens
 
-![Olive Greens](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/OliveGreens.png)
+![Green Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Greens.png)
+
+![Olive Green Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/OliveGreens.png)
 
 
