@@ -216,3 +216,8 @@ Just to get you started, here is a list of predefined colours in Goopy with thei
 
 ![Yellow Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Yellows.png)
 
+#### Turquoises
+
+![Turquoise Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Turquoises.png)
+
+
