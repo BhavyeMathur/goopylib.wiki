@@ -74,14 +74,11 @@ rand_cmyk = RandomColourCMYK(c=56, k=90)  # The M & K are randomized
 Goopy offers two functions called ```ColourGradient()``` and ```ColourGradient2D()```. These functions take colours as an input and return a list of colours that form a gradient between them. Here is a very simple implementation of this:
 
 ```python
-from goopylib.objects.imports import *
-from goopylib.colours import *
+number_of_divisions = 17  # This specifies how many colours to put between the start & end
 
-window = GraphWin("Test Window", width=800, height=800, autoflush=False)
+for y_pos in range(30, 770, 45):   # To draw multiple examples of the gradient
 
-number_of_divisions = 17
-
-for y_pos in range(30, 770, 45):
+    # Here, we supply random colours for the start & end values
     gradient = ColourGradient(colour_start=RandomColourRGB(), colour_end=RandomColourRGB(), divisions=number_of_divisions)
 
     current_colour = 0
