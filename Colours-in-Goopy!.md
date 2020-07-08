@@ -73,6 +73,61 @@ rand_cmyk = RandomColourCMYK(c=56, k=90)  # The M & K are randomized
 
 Goopy offers two functions called ```ColourGradient()``` and ```ColourGradient2D()```. These functions take colours as an input and return a list of colours that form a gradient between them. Here is a very simple implementation of this:
 
+```python
+from goopylib.objects.imports import *
+from goopylib.colours import *
+
+window = GraphWin("Test Window", width=800, height=800, autoflush=False)
+
+number_of_divisions = 17
+
+for y_pos in range(30, 770, 45):
+    gradient = ColourGradient(colour_start=RandomColourRGB(), colour_end=RandomColourRGB(), divisions=number_of_divisions)
+
+    current_colour = 0
+    for x_pos in range(30, 30 + 45 * number_of_divisions, 45):
+        Rectangle(Point(x_pos - 20, y_pos - 20), Point(x_pos + 20, y_pos + 20), fill=gradient[current_colour]).draw(window)
+        current_colour += 1
+
+while True:
+    window.update_win()
+```
+
+This code outputs:
+
+![1-D Colour Gradient Example](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/1D-ColourGradient.png)
+
+Here, we can see that the ColourGradient() function takes 3 inputs: ```start_colour``` which defaults to white if nothing is provided, ```end_colour``` which defaults to black if nothing is provided and ```divisions``` which defaults to 10. The Colour Gradient is formed smoothly between the start & end colours with ```divisions``` number of divisions. 
+
+Now look at this 2D Gradient where we have reduced the size of the rectangles so that they are barely visible as singular rectangles:
+
+```python
+from goopylib.objects.imports import *
+from goopylib.colours import *
+
+window = GraphWin("Test Window", width=800, height=800)
+
+rect_size = 5
+gap = 0
+gradient = ColourGradient2D(RandomColourRGB(), RandomColourRGB(), RandomColourRGB(), RandomColourRGB(),
+                            divisions_x=len(range(30, 770, (gap + rect_size * 2))),
+                            divisions_y=len(range(30, 770, (gap + rect_size * 2))))
+
+for i, y_pos in enumerate(range(30, 770, (gap + rect_size) * 2)):
+    for j, x_pos in enumerate(range(30, 770, (gap + rect_size) * 2)):
+        Rectangle(Point(x_pos - rect_size, y_pos - rect_size),
+                  Point(x_pos + rect_size, y_pos + rect_size), fill=gradient[j][i], outline_width=0).draw(window)
+
+while True:
+    window.update_win()
+```
+
+![2-D Colour Gradient Example](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/2D-ColourGradient.png)
+
+Wow! That is beautiful! The change we have also made here is reducing the size of every rectangle and reducing the gap between them so that we can get a smooth gradient. As you can see, the 2D Gradient Function takes in 4 inputs ```start_colour1``` (top-left), ```end_colour1``` (top-right), ```start_colour2``` (bottom-left), and ```end_colour2``` (bottom-right). Along with this, we also give it the number of divisions in both the x & y directions.
+
+Now also note in both of these examples, we have given the gradient random colours, but you could just easily give it your own custom colours too!
+
 
 
 ***
