@@ -1,1 +1,3 @@
-To-Do
+Colour is something that is very important to make a good looking application and so I've compiled a list of colours that Goopy provides by default and how can create your own. 
+
+Goopy takes a large turn from libraries like Tkinter where the colour 'green' refers to the highly saturated ```rgb(0, 255, 0)``` or red being ```rgb(255, 0, 0)```. In truth, these colours look horrible and are very rarely useful while making applications. 
