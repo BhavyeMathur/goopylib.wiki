@@ -229,4 +229,8 @@ Just to get you started, here is a list of predefined colours in Goopy with thei
 
 ![Olive Green Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/OliveGreens.png)
 
+#### Purples & Violets
+
+![Purple Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Purples.png)
+
 
