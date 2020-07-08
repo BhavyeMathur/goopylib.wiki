@@ -36,7 +36,7 @@ The other classes aren't exactly Graphics Objects, they just sort of help with c
 * [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window) - This creates a window for you to draw the other objects on
 * [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!) - This helps position the objects on the window
 
-### Lists of Objects: 
+## Lists of Objects: 
 
 There are a lot of options that you can specify in Goopy and so, to make it easier for everyone to get an idea of what they are, here is a list:
 
