@@ -233,4 +233,6 @@ Just to get you started, here is a list of predefined colours in Goopy with thei
 
 ![Purple Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Purples.png)
 
+![Violet Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Violets.png)
+
 
