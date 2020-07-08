@@ -68,6 +68,13 @@ rand_hex = RandomColourHex(green="ff", red="a5")  # Only Blue is randomized
 # or
 rand_cmyk = RandomColourCMYK(c=56, k=90)  # The M & K are randomized
 ```
+
+### Colour Gradients
+
+Goopy offers two functions called ```ColourGradient()``` and ```ColourGradient2D()```. These functions take colours as an input and return a list of colours that form a gradient between them. Here is a very simple implementation of this:
+
+
+
 ***
 
 
