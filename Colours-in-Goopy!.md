@@ -204,5 +204,5 @@ Just to get you started, here is a list of predefined colours in Goopy with thei
 
 #### Reds & Pinks
 
-![Red & Pink Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/Reds.png)
+![Red & Pink Shades](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/RedsPinks.png)
 
