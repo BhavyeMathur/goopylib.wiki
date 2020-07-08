@@ -38,10 +38,10 @@ The other classes aren't exactly Graphics Objects, they just sort of help with c
 
 ## Lists of Objects: 
 
-There are a lot of options that you can specify in Goopy and so, to make it easier for everyone to get an idea of what they are, here are some lists:
+There are a lot of options that you can specify in Goopy and so, to make it easier for everyone to get an idea of what they are, here is some documentation containing examples and lists of options:
 
 * [Mouse Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
-* [Colours](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Colours)
+* [A List of Colours](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!)
 
 But, Goop is not limited to just this. This next part might not be for everyone, but if you ever require vector graphic functions or easing for your animations, Goopy provides mathematical functions for help with animations and vector graphics:
 
