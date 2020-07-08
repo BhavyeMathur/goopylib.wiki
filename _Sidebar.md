@@ -2,6 +2,8 @@
 
 # **Documentation**
 
+## Graphics Objects
+
 ### Primitive Classes
 
 * [GraphicsObject](https://github.com/BhavyeMathur/goopy/wiki/GraphicsObject:-The-Mother-of-All)
@@ -27,6 +29,17 @@
 * [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window)
 * [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!)
 * [Internal Classes](https://github.com/BhavyeMathur/goopy/wiki/_BBox,-Vector-Equations,-and-the-Transform-Classes)
+
+## Graphics Math Functions
+
+* [Easing Functions](https://github.com/BhavyeMathur/goopylib/wiki/Easing-Functions)
+* [Bezier Curve](https://github.com/BhavyeMathur/goopylib/wiki/Bezier-Curve-Function)
+* [B-Spline](https://github.com/BhavyeMathur/goopylib/wiki/B-Spline-Curves)
+
+## Lists of Options
+
+* [Mouse Cursors](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Cursors)
+* [Colours](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Colours)
 
 # **New & Planned Features**
 
