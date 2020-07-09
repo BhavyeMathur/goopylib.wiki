@@ -42,23 +42,23 @@ while True:
 
 The GraphWin has several customizable options which are listed here. You can set these functions while creating the GraphWin like the example showed with the title, width, and height.
 
-1. ```title``` - the title of the window (string)
+1. ```title``` - the title of the window (`string`)
 
 The window dimensions & position are all **rounded down to the nearest integer**
 
-2. ```width```, ```height``` - the width & height of the window in pixels (int or float)
-3. ```min_width```, ```min_height``` - if the window is resizable, these are the minimum dimensions it can have (int or float)
-4. ```max_width```, ```max_height``` - if the window is resizable, these are the maximum dimensions it can have (int or float)
+2. ```width```, ```height``` - width & height of the window in pixels (int or float)
+3. ```min_width```, ```min_height``` - if the window is resizable, the minimum dimensions it can have (int or float)
+4. ```max_width```, ```max_height``` - if the window is resizable, the maximum dimensions it can have (int or float)
 5. ```resizable_width```, ```resizable_height``` - is the window resizable? (```boolean```)
-6. ```x_pos```, ```y_pos``` - the position of the window relative to the top-left of your screen (int or float)
-7. ```style``` - if a style is assigned, the window attributes with be configured from it. Look at [styles] (To-Do) for more
-8. ```bk_colour``` - the background colour of the window, overrides the style (```Colour``` type, see [Colours in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!))
-9. ```icon``` - a .ico file that shows up as the window icon (```string```, the path to the file)
+6. ```x_pos```, ```y_pos``` - position of the window relative to the top-left of your screen (int or float)
+7. ```style``` - if a style is assigned, the window attributes will be configured from it. Look at [styles] (To-Do) for more
+8. ```bk_colour``` - background colour of the window, overrides the style (```Colour``` type, see [Colours in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!))
+9. ```icon``` - a .ico file that shows up as the window icon (```string```, path to the file)
 
 It is recommended that `autoflush` is `False` and that you update the window manually as doing otherwise can cause blinking objects when redrawing and other issues. 
 
 10. ```autoflush``` - does the window update automatically? (```boolean```)
-11. ```cursor``` - what should the cursor be inside the window? (```string```, see [Cursors in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Cursors))
+11. ```cursor``` - what should the mouse cursor be inside the window? (```string```, see [Cursors in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Cursors))
 12. ```border_relief``` - the relief of the window border (```string```, see [Relief List] (To-Do))
 13. ```border_width``` -  width of the border in pixels (```integer``` or ```float```)
 
@@ -77,7 +77,13 @@ This is a list of all the functions in the GraphWin.
 
 #### Mouse & Keyboard Functions
 
-These functions allow you to take input from the user and are in the format `check_{mousebutton}_mouse_{type}()` and `get_{mousebutton}_mouse_{type}()`.
+These functions allow you to take input from the user and are in the format 
+
+```python
+check_{mousebutton}_mouse_{type}() 
+# and 
+get_{mousebutton}_mouse_{type}()
+```
 
 This is the general format for mouse event functions and they each return a Point object `Point(mouse_x, mouse_y)` with the coordinates of the event. `mousebutton` can be anyone of `left`, `right`, and `middle` while `{type}` can be either `click` or `press`. 
 
@@ -85,7 +91,7 @@ To check/get double or triple mouse events, the format changes to `check_{clicks
 
 For example: `check_left_mouse_click()`, `get_middle_mouse_press()`, etc. 
 
-The difference between the `get` and `check` variants is that getting waits until an event occurs whereas check returns a `None` value if no event has occurred. 
+The difference between the get and check variants is that getting waits until an event occurs whereas check returns a `None` value if no event has occurred. 
 
 There are a few other functions too
 
@@ -123,8 +129,8 @@ For more information about easing functions, see [Easing in Goopy] (To-Do). Thes
 7. `glide_to_point(p, time, easing_x, easing_y)` - Moves the window to the Point specified as `Point(x, y)`
 
 #### Getting Window Attributes
-1. ```get_window_pos()``` - Returns the position of the window relative to the top-left of the screen returns a `Point(x, y)` object
-2. ```get_bk_colour()``` - Returns the background colour of the window returns a `Colour`
+1. ```get_window_pos()``` - Returns the position of the window relative to the top-left of the screen as a `Point(x, y)` object
+2. ```get_bk_colour()``` - Returns the background colour of the window as a `Colour` object
 3. `get_size()` - Returns the size (`width, height`) of the window in pixels 
 4. `get_width()`
 5. `get_height()`
