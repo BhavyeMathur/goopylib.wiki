@@ -52,6 +52,44 @@ It is recommended that autoflush is off and that you update the window manually 
 12. ```border_relief``` - the relief of the window border (```string```, see [Relief List] (To-Do))
 13. ```border_width``` -  width of the border in pixels (```integer``` or ```float```)
 
+## GraphWin Functions List
+
+This is a list of all the functions in the GraphWin. The value in the brackets at the end denotes what the function returns
+
+#### Getting Window Attributes
+1. ```get_window_pos()``` - Returns the position of the window relative to the top-left of the screen (```Point(x, y)```)
+2. ```get_bk_colour()``` - Returns the background colour of the window (```Colour``` object)
+
+#### Movement Functions
+
+The ```dx```, ```dy```, ```x```, ```y```, & ```time``` values are all integers or floats (internally rounded down except for ```time```). All of these functions return ```self```, i.e. the window object itself.
+
+1. ```move(dx, dy)``` - Moves the window by dx, dy
+2. ```move_x(dx)``` - Moves the window by dx
+3. ```move_y(dy)``` - Moves the window by dy
+
+<br>
+
+4. ```move_to(x, y)``` - Moves the window to the specified location
+5. ```move_to_x(x)``` - Moves the window to the X location
+6. ```move_to_y(y)``` - Moves the window to the Y location
+
+#### Gliding Functions
+
+Gliding functions move the window to a location over a period of time rather than just instantly. The ```time``` & ```easing``` arguments for these functions need not be provided as they default to ```1``` and ```ease_linear()``` respectively. 
+
+For more information about easing functions, see [Easing in Goopy] (To-Do).
+
+1. ```glide(dx, dy, time, easing_x, easing_y)``` - Moves the window by dx, dy
+2. ```glide_x(dx, time, easing)``` - Moves the window by dx
+3. ```glide_y(dy, time, easing)``` - Moves the window by dy
+
+<br>
+
+4. ```glide_to(x, y, time, easing_x, easing_y)``` - Moves the window to the specified location
+5. ```glide_to_x(x, time, easing)``` - Moves the window to the X location
+6. ```glide_to_y(y, time, easing)``` - Moves the window to the Y location
+
 ## Autoflush in the GraphWin
 
 It is recommended that the ```autoflush``` parameter of the GraphWin is ```False``` and we can demonstrate why using a simple example:
