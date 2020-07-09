@@ -1,1 +1,86 @@
-To-Do
+## The Basics
+
+The GraphWin is what you use to draw objects on top of and internally, it is an implementation of a Tkinter TopLevel Canvas. It creates a window that you can customize a lot of options with but before we get to that, let us take a look at the basics. Here is how you create a window:
+
+```python
+# This is how to import only the GraphWin
+#from goopylib.GraphWin import GraphWin
+# This imports all the modules in Goopy
+
+from goopylib.imports import *
+
+window = GraphWin(title="This is a window!", width=500, height=500)
+
+# This acts as the mainloop
+while True:
+    update(24)  # Update at a rate of 24 FPS
+```
+
+This should output a white window with a width & height of 500 pixels. To draw on objects on the GraphWin, we use the ```draw``` function which is implemented in every GraphicsObject.
+
+```python
+# Place this code before the while loop if you want to draw the Rectangle at the start
+Rectangle(Point(100, 100), Point(400, 400)).draw(window)  # Here, we pass the variable with the GraphWin
+```
+
+## GraphWin options
+
+The GraphWin has several customizable options which are listed here:
+
+1. ```title``` - the title of the window (string)
+
+The window dimensions & position are all **rounded down to the nearest integer**
+
+2. ```width```, ```height``` - the width & height of the window in pixels (```int``` or ```float```)
+3. ```min_width```, ```min_height``` - if the window is resizable, these are the minimum dimensions it can have (```int``` or ```float```)
+4. ```max_width```, ```max_height``` - if the window is resizable, these are the maximum dimensions it can have (```int``` or ```float```)
+5. ```resizable_width```, ```resizable_height``` - is the window resizable? (```boolean```)
+6. ```x_pos```, ```y_pos``` - the position of the window relative to the top-left of your screen (```int``` or ```float```)
+
+<br>
+
+7. ```style``` - if a style is assigned, the window attributes with be configured from it. Look at [styles] (To-Do) for more
+8. ```bk_colour``` - the background colour of the window, overrides the style (```Colour``` type, see [Colours in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!))
+9. ```icon``` - a .ico file that shows up as the window icon (```string```, the path to the file)
+
+It is recommended that autoflush is off and that you update the window manually as doing otherwise can cause blinking objects when redrawing and other issues. 
+
+10. ```autoflush``` - does the window update automatically? (```boolean```)
+11. ```cursor``` - what should the cursor be inside the window? (```string```, see [Cursors in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Cursors))
+<br>
+
+12. ```border_relief``` - the relief of the window border (```string```, see [Relief List] (To-Do))
+13. ```border_width``` -  width of the border in pixels (```integer``` or ```float```)
+
+## Autoflush in the GraphWin
+
+It is recommended that the ```autoflush``` parameter of the GraphWin is ```False``` and we can demonstrate why using a simple example:
+
+```python
+from goopylib.imports import *
+
+window = GraphWin(title="This is a window!", width=500, height=500)  # Autoflush defaults to True
+
+rect = Rectangle(Point(10, 230), Point(50, 270)).draw(window)
+rect.glide(dx=200, time=2) # This makes the Rectangle slowly move across the screen 200 pixels in 2 seconds
+
+while True:
+    update(24)
+```
+
+Now compare this code to 
+
+```python
+from goopylib.imports import *
+
+window = GraphWin(title="This is a window!", width=500, height=500, autoflush=False)
+
+rect = Rectangle(Point(10, 230), Point(50, 270)).draw(window)
+rect.glide_x(dx=200, time=2) # This makes the Rectangle slowly move across the screen horizontally (x) 200 pixels in 2 seconds
+
+while True:
+    window.update_win()  # Updating the window manually
+    update(24)  
+```
+
+You will notice that in the first example, the Rectangle will tend to flicker whereas this won't occur in the second example. 
