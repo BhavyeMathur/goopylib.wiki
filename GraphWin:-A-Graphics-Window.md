@@ -31,11 +31,11 @@ The GraphWin has several customizable options which are listed here:
 
 The window dimensions & position are all **rounded down to the nearest integer**
 
-2. ```width```, ```height``` - the width & height of the window in pixels (```int``` or ```float```)
-3. ```min_width```, ```min_height``` - if the window is resizable, these are the minimum dimensions it can have (```int``` or ```float```)
-4. ```max_width```, ```max_height``` - if the window is resizable, these are the maximum dimensions it can have (```int``` or ```float```)
+2. ```width```, ```height``` - the width & height of the window in pixels (int or float)
+3. ```min_width```, ```min_height``` - if the window is resizable, these are the minimum dimensions it can have (int or float)
+4. ```max_width```, ```max_height``` - if the window is resizable, these are the maximum dimensions it can have (int or float)
 5. ```resizable_width```, ```resizable_height``` - is the window resizable? (```boolean```)
-6. ```x_pos```, ```y_pos``` - the position of the window relative to the top-left of your screen (```int``` or ```float```)
+6. ```x_pos```, ```y_pos``` - the position of the window relative to the top-left of your screen (int or float)
 7. ```style``` - if a style is assigned, the window attributes with be configured from it. Look at [styles] (To-Do) for more
 8. ```bk_colour``` - the background colour of the window, overrides the style (```Colour``` type, see [Colours in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!))
 9. ```icon``` - a .ico file that shows up as the window icon (```string```, the path to the file)
