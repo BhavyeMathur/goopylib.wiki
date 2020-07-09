@@ -43,7 +43,7 @@ The window dimensions & position are all **rounded down to the nearest integer**
 8. ```bk_colour``` - the background colour of the window, overrides the style (```Colour``` type, see [Colours in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!))
 9. ```icon``` - a .ico file that shows up as the window icon (```string```, the path to the file)
 
-It is recommended that autoflush is off and that you update the window manually as doing otherwise can cause blinking objects when redrawing and other issues. 
+It is recommended that `autoflush` is `False` and that you update the window manually as doing otherwise can cause blinking objects when redrawing and other issues. 
 
 10. ```autoflush``` - does the window update automatically? (```boolean```)
 11. ```cursor``` - what should the cursor be inside the window? (```string```, see [Cursors in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Cursors))
@@ -55,10 +55,6 @@ It is recommended that autoflush is off and that you update the window manually 
 ## GraphWin Functions List
 
 This is a list of all the functions in the GraphWin. The value in the brackets at the end denotes what the function returns
-
-#### Getting Window Attributes
-1. ```get_window_pos()``` - Returns the position of the window relative to the top-left of the screen (```Point(x, y)```)
-2. ```get_bk_colour()``` - Returns the background colour of the window (```Colour``` object)
 
 #### Movement Functions
 
@@ -73,12 +69,13 @@ The ```dx```, ```dy```, ```x```, ```y```, & ```time``` values are all integers o
 4. ```move_to(x, y)``` - Moves the window to the specified location
 5. ```move_to_x(x)``` - Moves the window to the X location
 6. ```move_to_y(y)``` - Moves the window to the Y location
+7. `move_to_point(p)` - Moves the window to the Point specified as `Point(x, y)`
 
 #### Gliding Functions
 
 Gliding functions move the window to a location over a period of time rather than just instantly. The ```time``` & ```easing``` arguments for these functions need not be provided as they default to ```1``` and ```ease_linear()``` respectively. 
 
-For more information about easing functions, see [Easing in Goopy] (To-Do).
+For more information about easing functions, see [Easing in Goopy] (To-Do). These functions return the window object too. 
 
 1. ```glide(dx, dy, time, easing_x, easing_y)``` - Moves the window by dx, dy
 2. ```glide_x(dx, time, easing)``` - Moves the window by dx
@@ -89,6 +86,33 @@ For more information about easing functions, see [Easing in Goopy] (To-Do).
 4. ```glide_to(x, y, time, easing_x, easing_y)``` - Moves the window to the specified location
 5. ```glide_to_x(x, time, easing)``` - Moves the window to the X location
 6. ```glide_to_y(y, time, easing)``` - Moves the window to the Y location
+7. `glide_to_point(p, time, easing_x, easing_y)` - Moves the window to the Point specified as `Point(x, y)`
+
+#### Getting Window Attributes
+1. ```get_window_pos()``` - Returns the position of the window relative to the top-left of the screen (```Point(x, y)```)
+2. ```get_bk_colour()``` - Returns the background colour of the window (```Colour``` object)
+
+#### Setting Window Attributes
+1. `set_background(colour)`
+2. `set_border_width(width)`
+3. `set_border_relief(relief)`
+4. `set_cursor(cursor)`
+5. `set_resizable(resizable_width, resizable_height)`
+6. `set_resizable_width(resizable_width)`
+7. `set_resizable_height(resizable_height)`
+8. `set_icon(icon)` 
+9. `set_title(title)`
+10. `set_width(width)`
+11. `set_height(height)`
+12. `set_min_height(min_height)`
+13. `set_min_width(min_width)`
+14. `set_size(width, height)`
+15. `set_min_size(min_width, min_height)`
+16. `set_max_size(max_width, max_height)`
+17. `set_max_width(max_width)`
+18. `set_max_height(max_height)`
+19. `set_coords(x1, y1, x2, y2)`
+
 
 ## Autoflush in the GraphWin
 
