@@ -40,7 +40,7 @@ while True:
 
 ## GraphWin options
 
-The GraphWin has several customizable options which are listed here:
+The GraphWin has several customizable options which are listed here. You can set these functions while creating the GraphWin like the example showed with the title, width, and height.
 
 1. ```title``` - the title of the window (string)
 
@@ -83,7 +83,7 @@ This is the general format for mouse event functions and they each return a Poin
 
 To check/get double or triple mouse events, the format changes to `check_{clicks}_{mousebutton}_mouse_{type}()` and `get_{clicks}_{mousebutton}_mouse_{type}()` where `{clicks}` can be either `double` or `triple`. 
 
-For examples: `check_left_mouse_click()`, `get_middle_mouse_press()`, etc. 
+For example: `check_left_mouse_click()`, `get_middle_mouse_press()`, etc. 
 
 The difference between the `get` and `check` variants is that getting waits until an event occurs whereas check returns a `None` value if no event has occurred. 
 
