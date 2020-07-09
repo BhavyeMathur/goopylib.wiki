@@ -5,8 +5,8 @@ The GraphWin is what you use to draw objects on top of and internally, it is an 
 ```python
 # This is how to import only the GraphWin
 #from goopylib.GraphWin import GraphWin
-# This imports all the modules in Goopy
 
+# This imports all the modules in Goopy
 from goopylib.imports import *
 
 window = GraphWin(title="This is a window!", width=500, height=500)
