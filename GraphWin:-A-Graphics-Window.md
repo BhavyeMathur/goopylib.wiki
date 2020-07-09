@@ -51,6 +51,36 @@ It is recommended that `autoflush` is `False` and that you update the window man
 
 This is a list of all the functions in the GraphWin.
 
+#### Important Functions
+
+1. `close()` - Closes the window
+2. `update_win()` - Updates the window
+3. `is_closed()` - Checks if the window is closed
+4. `is_open()` - Checks if the window is open
+5. `clear()` - Clears the window
+6. `redraw()` - Redraws everything on the window
+
+#### Mouse & Keyboard Functions
+
+These functions allow you to take input from the user and are in the format `check_{mousebutton}_mouse_{type}()` and `get_{mousebutton}_mouse_{type}()`.
+
+This is the general format for mouse event functions and they each return a Point object `Point(mouse_x, mouse_y)` with the coordinates of the event. `mousebutton` can be anyone of `left`, `right`, and `middle` while `{type}` can be either `click` or `press`. 
+
+To check/get double or triple mouse events, the format changes to `check_{clicks}_{mousebutton}_mouse_{type}()` and `get_{clicks}_{mousebutton}_mouse_{type}()` where `{clicks}` can be either `double` or `triple`. 
+
+For examples: `check_left_mouse_click()`, `get_middle_mouse_press()`, etc. 
+
+The difference between the `get` and `check` variants is that getting waits until an event occurs whereas check returns a `None` value if no event has occurred. 
+
+There are a few other functions too
+
+1. `check_mouse_scroll()` - Gets the value of the mouse scroll wheel
+2. `get_last_mouse()` - Gets the location of the last event
+3. `check_mouse_motion()` - Gets the location of the mouse if it has moved
+4. `check_left_mouse_down()` - `left` can be replaced with either `middle` or `right`. This returns `True` if the mouse button is being held and `False` otherwise. 
+
+The Keyboard functions do not currently work and so they are not included here right now. 
+
 #### Movement Functions
 
 The ```dx```, ```dy```, ```x```, ```y```, & ```time``` values are all integers or floats (internally rounded down except for ```time```). All of these functions return ```self```, i.e. the window object itself.
@@ -80,6 +110,9 @@ For more information about easing functions, see [Easing in Goopy] (To-Do). Thes
 #### Getting Window Attributes
 1. ```get_window_pos()``` - Returns the position of the window relative to the top-left of the screen returns a `Point(x, y)` object
 2. ```get_bk_colour()``` - Returns the background colour of the window returns a `Colour`
+3. `get_size()` - Returns the size (`width, height`) of the window in pixels 
+4. `get_width()`
+5. `get_height()`
 
 #### Setting Window Attributes
 
@@ -110,6 +143,13 @@ These resizable values are `True` by default
 17. `set_max_width(max_width)`
 18. `set_max_height(max_height)`
 19. `set_coords(x1, y1, x2, y2)` - This sets the virtual coordinates of the window from top-left (`x1, y1`) to bottom-right (`x2-y2`) without affecting the actual coordinates. This can be used to move the view of the window around, make this value a constant, etc. You can also stretch the window through this though it is not recommended as `text` & `entries` won't undergo the stretch. 
+
+#### Misc Functions
+
+1. `plot(x, y, colour)` - Plots a pixel at `x, y` with a colour (defaults to `BLACK`)
+2. `flush()` - Updates the drawing on the window (not recommended, use `update_win()` instead)
+3. `update()` - Updates the window (not recommended, use `update_win()` instead)
+4. `save_canvas` - Saves a snapshot of the window (doesn't work properly yet)
 
 
 ## Autoflush in the GraphWin
