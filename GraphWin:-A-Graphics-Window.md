@@ -20,8 +20,23 @@ This should output a white window with a width & height of 500 pixels. To draw o
 
 ```python
 # Place this code before the while loop if you want to draw the Rectangle at the start
-Rectangle(Point(100, 100), Point(400, 400)).draw(window)  # Here, we pass the variable with the GraphWin
+rect = Rectangle(Point(100, 100), Point(400, 400)).draw(window)  # Here, we pass the variable with the GraphWin
 ```
+
+Now, let's try creating a program that detects if the rectangle has been clicked:
+
+```python
+# You can edit the mainloop to this
+while True:
+    mouse_pos = window.check_left_mouse_click()  # Getting the coordinates of a click if one occured
+    if rect.is_clicked(mouse_pos): 
+        print("Rectangle was Clicked")
+
+    mouse_pos = window.check_mouse_motion() # Gets current mouse position
+    if rect.is_clicked(mouse_pos):
+        print("Mouse hovering over Rectangle")
+```
+
 
 ## GraphWin options
 
