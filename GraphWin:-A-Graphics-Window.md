@@ -36,9 +36,6 @@ The window dimensions & position are all **rounded down to the nearest integer**
 4. ```max_width```, ```max_height``` - if the window is resizable, these are the maximum dimensions it can have (```int``` or ```float```)
 5. ```resizable_width```, ```resizable_height``` - is the window resizable? (```boolean```)
 6. ```x_pos```, ```y_pos``` - the position of the window relative to the top-left of your screen (```int``` or ```float```)
-
-<br>
-
 7. ```style``` - if a style is assigned, the window attributes with be configured from it. Look at [styles] (To-Do) for more
 8. ```bk_colour``` - the background colour of the window, overrides the style (```Colour``` type, see [Colours in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!))
 9. ```icon``` - a .ico file that shows up as the window icon (```string```, the path to the file)
@@ -47,14 +44,12 @@ It is recommended that `autoflush` is `False` and that you update the window man
 
 10. ```autoflush``` - does the window update automatically? (```boolean```)
 11. ```cursor``` - what should the cursor be inside the window? (```string```, see [Cursors in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Cursors))
-<br>
-
 12. ```border_relief``` - the relief of the window border (```string```, see [Relief List] (To-Do))
 13. ```border_width``` -  width of the border in pixels (```integer``` or ```float```)
 
 ## GraphWin Functions List
 
-This is a list of all the functions in the GraphWin. The value in the brackets at the end denotes what the function returns
+This is a list of all the functions in the GraphWin.
 
 #### Movement Functions
 
@@ -63,9 +58,6 @@ The ```dx```, ```dy```, ```x```, ```y```, & ```time``` values are all integers o
 1. ```move(dx, dy)``` - Moves the window by dx, dy
 2. ```move_x(dx)``` - Moves the window by dx
 3. ```move_y(dy)``` - Moves the window by dy
-
-<br>
-
 4. ```move_to(x, y)``` - Moves the window to the specified location
 5. ```move_to_x(x)``` - Moves the window to the X location
 6. ```move_to_y(y)``` - Moves the window to the Y location
@@ -80,26 +72,32 @@ For more information about easing functions, see [Easing in Goopy] (To-Do). Thes
 1. ```glide(dx, dy, time, easing_x, easing_y)``` - Moves the window by dx, dy
 2. ```glide_x(dx, time, easing)``` - Moves the window by dx
 3. ```glide_y(dy, time, easing)``` - Moves the window by dy
-
-<br>
-
 4. ```glide_to(x, y, time, easing_x, easing_y)``` - Moves the window to the specified location
 5. ```glide_to_x(x, time, easing)``` - Moves the window to the X location
 6. ```glide_to_y(y, time, easing)``` - Moves the window to the Y location
 7. `glide_to_point(p, time, easing_x, easing_y)` - Moves the window to the Point specified as `Point(x, y)`
 
 #### Getting Window Attributes
-1. ```get_window_pos()``` - Returns the position of the window relative to the top-left of the screen (```Point(x, y)```)
-2. ```get_bk_colour()``` - Returns the background colour of the window (```Colour``` object)
+1. ```get_window_pos()``` - Returns the position of the window relative to the top-left of the screen returns a `Point(x, y)` object
+2. ```get_bk_colour()``` - Returns the background colour of the window returns a `Colour`
 
 #### Setting Window Attributes
+
+These are all pretty self-explanatory and the inputs arguments are the same as those in the options.
+
 1. `set_background(colour)`
 2. `set_border_width(width)`
 3. `set_border_relief(relief)`
 4. `set_cursor(cursor)`
+
+These resizable values are `True` by default
+
 5. `set_resizable(resizable_width, resizable_height)`
 6. `set_resizable_width(resizable_width)`
 7. `set_resizable_height(resizable_height)`
+
+<br>
+
 8. `set_icon(icon)` 
 9. `set_title(title)`
 10. `set_width(width)`
@@ -111,7 +109,7 @@ For more information about easing functions, see [Easing in Goopy] (To-Do). Thes
 16. `set_max_size(max_width, max_height)`
 17. `set_max_width(max_width)`
 18. `set_max_height(max_height)`
-19. `set_coords(x1, y1, x2, y2)`
+19. `set_coords(x1, y1, x2, y2)` - This sets the virtual coordinates of the window from top-left (`x1, y1`) to bottom-right (`x2-y2`) without affecting the actual coordinates. This can be used to move the view of the window around, make this value a constant, etc. You can also stretch the window through this though it is not recommended as `text` & `entries` won't undergo the stretch. 
 
 
 ## Autoflush in the GraphWin
