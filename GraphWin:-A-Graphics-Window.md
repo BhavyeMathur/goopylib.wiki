@@ -200,4 +200,4 @@ while True:
 
 You will notice that in the first example, the Rectangle will tend to well.. not move unless you move your mouse over the window, click it, or something else that triggers the window updating. This is in stark contrast to the second example where the motion of the rectangle is very fluid.
 
-Sometimes, when drawing objects and moving them manually (not through the ```glide``` function but the ```move``` function) the objects will tend to flicker if autoflush if off because the window is updating both when the object undraws, and also when it draws itself again. 
+Sometimes, when drawing objects and moving them manually (not through the ```glide``` function but the ```move``` function) the objects will tend to flicker if autoflush is off because the window is updating both when the object undraws, and also when it draws itself again. 
