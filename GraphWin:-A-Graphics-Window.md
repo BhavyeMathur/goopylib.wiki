@@ -37,12 +37,14 @@ while True:
         print("Mouse hovering over Rectangle")
 ```
 
+***
+
 
 ## GraphWin options
 
 The GraphWin has several customizable options which are listed here. You can set these functions while creating the GraphWin like the example showed with the title, width, and height.
 
-1. ```title``` - the title of the window (`string`)
+1. `title` - the title of the window (`string`)
 
 The window dimensions & position are all **rounded down to the nearest integer**
 
@@ -129,11 +131,16 @@ For more information about easing functions, see [Easing in Goopy] (To-Do). Thes
 7. `glide_to_point(p, time, easing_x, easing_y)` - Moves the window to the Point specified as `Point(x, y)`
 
 #### Getting Window Attributes
-1. ```get_window_pos()``` - Returns the position of the window relative to the top-left of the screen as a `Point(x, y)` object
-2. ```get_bk_colour()``` - Returns the background colour of the window as a `Colour` object
-3. `get_size()` - Returns the size (`width, height`) of the window in pixels 
-4. `get_width()`
-5. `get_height()`
+1. `get_window_pos()` - Returns the position of the window relative to the top-left of the screen as a `Point(x, y)` object
+2. `get_bk_colour()` - Returns the background colour of the window as a `Colour` object
+3. `get_size()`, `get_width()`, `get_height()` - Return the size (`width, height`) of the window in pixels 
+4. `get_min_size()`, `get_min_width()`, `get_min_height()`
+5. `get_max_size()`, `get_max_width()`, `get_max_height()`
+6. `is_resizable()`, `is_width_resizable()`, `is_height_resizable()` - Return a `boolean` value
+7. `get_border_width()`, `get_border_relief()`
+8. `get_cursor()`
+9. `get_title()`
+10. `get_coords` - Returns the window coordinates `Point(topleft), Point(bottomright)`
 
 #### Setting Window Attributes
 
