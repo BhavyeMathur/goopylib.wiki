@@ -2,6 +2,11 @@
 
 # **Documentation**
 
+## Important Classes
+
+* [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window)
+* [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!)
+
 ## Graphics Objects
 
 ### Primitive Classes
@@ -26,8 +31,6 @@
 
 ### Internal & Other Classes
 
-* [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window)
-* [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!)
 * [Internal Classes](https://github.com/BhavyeMathur/goopy/wiki/_BBox,-Vector-Equations,-and-the-Transform-Classes)
 
 ## Graphics Math Functions
