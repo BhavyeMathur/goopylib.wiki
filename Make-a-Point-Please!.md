@@ -76,12 +76,20 @@ When comparing Points, i.e with `<`, `>`, etc. The Point closer to (0, 0) is con
 Here are a few special mentions:
 
 ```python
-
+# The << and >> operators when used with ints swap the coordinates those many times
+p << 3  # Gives 0, 10
+p >> 6  # Gives 10, 0
+```
+```python
+~p  # Gives Point(p.y, p.x)
+```
+```python
+5 in p  # Checks if one of the coordinates is 5
 ```
 
 The operators defined for the Point are `+`, `-`, `*`, `/`, `//`, `%`, `|`, `&`, `^`, `<<`, `>>`, `-` as in negating, `==`, `<`, `>`, `<=`, `>=`, `+=`, `-=`, `*=`, `/=`, `%=`, `//=`, `|=`, `&=`, `^=`, `<<=`, `>>=`, `~`, `in`
 
-The builtin functions defined for the Point are `dir()`, `bytes()`, `hex()`, `oct()`, `round()`, `pow()`, `bool()`, `abs()`, `divmod()`
+The builtin functions defined for the Point are `dir()`, `bytes()`, `hex()`, `oct()`, `round()`, `pow()`, `bool()`, `abs()`, `divmod()`, `len()`
 
 # Some Functions not Mentioned
 
