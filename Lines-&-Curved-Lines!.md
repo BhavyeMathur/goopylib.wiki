@@ -61,7 +61,7 @@ from [anzeljg.github.io/rin2/book2/2405/docs/tkinter/create_line](https://anzelj
 6. `capstyle` - 
 7. `joinstyle` - 
 
-![Line Styles](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Objects/LineStyles.png)
+![Line Styles](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Objects/LineStyle.png)
 
 8. `cursor` - What cursor should be shown when the mouse hovers over the Line? see [Cursors in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Cursors)
 9. `dash` - 
