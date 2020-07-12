@@ -58,8 +58,8 @@ while True:
 from [anzeljg.github.io/rin2/book2/2405/docs/tkinter/create_line](https://anzeljg.github.io/rin2/book2/2405/docs/tkinter/create_line.html)
 
 5. `arrow_scale` - This is `0.5` by default and controls how the arrow on the line scales as the width of the line increases. If it is `0.5`, the shape of the arrow will be scaled by `0.5 * outline_width`. If this is `0`, the arrow won't scale with the width. 
-6. `capstyle` - 
-7. `joinstyle` - 
+6. `capstyle` - This defines how the line looks at the start & end. This must be one of `round`, `butt`, or `projecting`.
+7. `joinstyle` - This defines how the line joins with other segments. This must be one of `round`, `bevel`, or `miter`.
 
 ![Line Styles](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Objects/LineStyle.png)
 
