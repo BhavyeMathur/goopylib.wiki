@@ -74,6 +74,10 @@ from [anzeljg.github.io/rin2/book2/2405/docs/tkinter/create_line](https://anzelj
 
 ## All Line Functions
 
+#### Important Functions
+
+1. `is_clicked(mouse_pos)` - Checks if the line has been clicked given a `Point()` object.
+
 #### Getter Functions
 
 1. `get_anchor()` - Returns the center of the Line
