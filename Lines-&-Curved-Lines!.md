@@ -71,14 +71,19 @@ from [anzeljg.github.io/rin2/book2/2405/docs/tkinter/create_line](https://anzelj
 > dash=(5, 1, 2, 1) and dashoff=3, the first pattern produced will be: 2 on, 1 off, 2 on, and 1 off. Subsequent patterns will be 5 on, 1 off, 2 on, and 1 off.
 
 10. `style` - This is a string referencing a config style (`string`)
-
+11. `bounds_width` - This dictates the thickness of the bounding box of the line, see the paragraph on **clickable lines** for more. 
+ 
 ## All Line Functions
 
-#### Important Functions
+### Important Functions
 
 1. `is_clicked(mouse_pos)` - Checks if the line has been clicked given a `Point()` object.
 
-#### Getter Functions
+**Clickable Lines**: Lines are a very unique object because of their ability to twist and turn and the fact that they might only be a few pixels thick. The latter may become a large problem if you are working with the `is_clicked()` function as the user might get frustrated due to the seeming inability to click a line just a few pixels wide.
+
+For this reason, the `bounds_width` argument is very important. By setting this argument to a higher number (say about 20 or so), the user gets more room to click the Line. That is, this argument widens the bounding box without effecting how the line looks.
+
+### Getter Functions
 
 1. `get_anchor()` - Returns the center of the Line
 2. `get_size()` - Returns the size (`width, height`) of the line
@@ -92,8 +97,9 @@ from [anzeljg.github.io/rin2/book2/2405/docs/tkinter/create_line](https://anzelj
 10. `get_capstyle()`
 11. `get_joinstyle()`
 12. `get_arrow_shape()`
+13. `get_bounds_width()`
 
-#### Setter Functions
+### Setter Functions
 
 The inputs to these functions is the same as that as the `__init__` function. 
 
@@ -108,5 +114,49 @@ The inputs to these functions is the same as that as the `__init__` function.
 9. `set_joinstyle(style)`
 10. `set_arrow_shape(shape, scale=True)` - If scale is `True`, the arrow of the line scales with its width, if `False`, its size stays constant.
 11. `set_dash(dash)`
+12. `set_bounds_width(width)`
 
 # Curved Line Class
+
+The curved line class is almost identical to the Line class - in fact, it is a subclass of the Line class. The only major difference with the curved line object is well... its ability to be curved. Here is how you would create a curved line:
+
+```python
+from goopylib.objects.CurvedLine import CurvedLine  # To only import the Curved Line object
+from goopylib.objects.imports import *  # Import all the basic objects & classes required to make an application/game
+
+window = GraphWin("Creating a curved line!", width=800, height=800, autoflush=False)
+
+line = CurvedLine(Point(100, 400), Point(400, 100), Point(700, 400), resolution=10, interpolation="cubic").draw(window)
+
+while True:
+    window.update_win()
+``` 
+
+You will notice we provided it an argument called `resolution`, & `interpolation`. The `resolution` argument dictates how 'close' the curved line is to the interpolation provided. Essentially, a curved line is created by taking the coordinates of the normal line, and interpolating between them `resolution` times. The algorithm used to interpolate is defined by the `interpolation` parameter which can be any one of `linear`, `cosine` (default), `cubic`, `hermit`, or `spline`. 
+
+As the `resolution` increases, the more accurate the line gets to the actual curved line and the better bounding-box it has. I find a resolution of at least `3` is required and nothing more than `10` may be needed.
+
+![Interpolation Comparisions](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Objects/CurvedLineInterpolations.png)
+
+You can see here a comparison between the different interpolation techniques.
+
+* 'linear' - Red
+* 'cosine' - Blue
+* 'cubic' - Violet
+* 'spline' - Green
+
+And here is the code used for this example:
+
+```python
+from goopylib.imports import *
+
+window = GraphWin("Test Window", width=800, height=800, autoflush=False)
+
+CurvedLine(Point(100, 400), Point(400, 100), Point(700, 400), resolution=10, outline=RED, interpolation="linear").draw(window)
+CurvedLine(Point(100, 400), Point(400, 100), Point(700, 400), resolution=10, outline=BLUE, interpolation="cosine").draw(window)
+CurvedLine(Point(100, 400), Point(400, 100), Point(700, 400), resolution=10, outline=VIOLET, interpolation="cubic").draw(window)
+CurvedLine(Point(100, 400), Point(400, 100), Point(700, 400), resolution=10, outline=GREEN, interpolation="spline").draw(window)
+
+while True:
+    window.update_win()
+```
