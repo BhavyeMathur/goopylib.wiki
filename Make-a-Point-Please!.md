@@ -21,7 +21,6 @@ And that's really about all you need to know to do almost everything! But, here 
 
 ```python
 # You can access the coordinates of the Point like so
-
 example_point.x
 example_point.y
 ```
@@ -41,11 +40,15 @@ new_point.move(dx=50, dy=20) # move_y, move_x, move_to, move_to_x, move_to_y are
 ```
 ```python
 # Want to calculate the distance between 2 points?
-
 example_point.distance(new_point)
 # or
 example_point.distance_x(new_point) # Only gets the x or y distances
 example_point.distance_y(new_point)
+```
+
+```python
+# You can even calculate the slope of a line between the 2 points!
+example_point.slope(new_point)
 ```
 
 # Maths with Points
