@@ -91,6 +91,8 @@ from [anzeljg.github.io/rin2/book2/2405/docs/tkinter/create_line](https://anzelj
 
 #### Setter Functions
 
+The inputs to these functions is the same as that as the `__init__` function. 
+
 1. `set_arrow(option)`
 2. `remove_arrows()`
 3. `set_arrow_both()`
@@ -100,7 +102,7 @@ from [anzeljg.github.io/rin2/book2/2405/docs/tkinter/create_line](https://anzelj
 7. `set_outline_width(outline_width)`
 8 `set_capstyle(style)`
 9. `set_joinstyle(style)`
-10. `set_arrow_shape(shape, scale=True)`
+10. `set_arrow_shape(shape, scale=True)` - If scale is `True`, the arrow of the line scales with its width, if `False`, its size stays constant.
 11. `set_dash(dash)`
 
 # Curved Line Class
