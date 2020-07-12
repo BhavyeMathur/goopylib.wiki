@@ -17,7 +17,7 @@
 * [Circle](https://github.com/BhavyeMathur/goopy/wiki/The-Circle-&-Oval-Classes)
 * [Polygon](https://github.com/BhavyeMathur/goopy/wiki/Need-more-Vertices%3F-Polygons!)
 * [Line & Curved Lines](https://github.com/BhavyeMathur/goopylib/wiki/Lines-&-Curved-Lines!)
-* [Arc](To-Do)
+* [Arc] (To-Do)
 * [Image](https://github.com/BhavyeMathur/goopy/wiki/The-Image-Class)
 * [Text](https://github.com/BhavyeMathur/goopy/wiki/This-is-Text)
 * [Entry](https://github.com/BhavyeMathur/goopy/wiki/Entries-for-User-Inputs)
