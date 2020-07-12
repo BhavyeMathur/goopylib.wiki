@@ -160,3 +160,36 @@ CurvedLine(Point(100, 400), Point(400, 100), Point(700, 400), resolution=10, out
 while True:
     window.update_win()
 ```
+
+Here is a comparison of using different resolutions with the lines. One thing to note is that even though these lines may looks very similar (resolution > 3 especially), they might not function properly with the `is_clicked()` function and you may not be able to detect certain clicks. For this purpose, a resolution above 5 is recommended (10 if possible). 
+
+![Resolution Comparisions](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Objects/CurvedLineResolutions.png)
+
+The code used for the above is:
+
+```python
+from goopylib.imports import *
+
+window = GraphWin("Test Window", width=800, height=800, autoflush=False)
+
+x = 10
+
+colour_grad1 = ColourGradient(LIGHTER_GREEN, DARKEST_GREEN, divisions=x)
+colour_grad2 = ColourGradient(LIGHTER_BLUE, DARKEST_BLUE, divisions=x)
+colour_grad3 = ColourGradient(LIGHTER_PURPLE, DARKEST_PURPLE, divisions=x)
+
+points = [Point(50, 400), Point(150, 200), Point(200, 600), Point(400, 100), Point(500, 200), Point(700, 700)]
+
+for p in points:  # Drawing the Points
+    Circle(p, 5, fill=VIOLET, outline_width=0).draw(window)
+
+for i in range(x):
+    CurvedLine(*points, interpolation="spline", resolution=i, outline=colour_grad1[i]).draw(window)
+    CurvedLine(*points, interpolation="cosine", resolution=i, outline=colour_grad2[i]).draw(window)
+    CurvedLine(*points, interpolation="cubic", resolution=i, outline=colour_grad3[i]).draw(window)
+
+while True:
+    window.update_win()
+```
+
+Now you may notice that my graph doesn't contain a line with the Hermite interpolation and this is because this is slightly different. If you use the Hermite interpolation, you CAN (not required) supply 2 other variables: `bias` (default 0) and `tension` default (1) which also dictate how the curve looks. 
