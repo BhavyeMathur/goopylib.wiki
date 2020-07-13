@@ -18,7 +18,7 @@ The other classes aren't exactly Graphics Objects, they just sort of help with c
 * [Circle](https://github.com/BhavyeMathur/goopy/wiki/The-Circle-&-Oval-Classes) - A child class of the oval to create circles.
 * [Polygon](https://github.com/BhavyeMathur/goopy/wiki/Need-more-Vertices%3F-Polygons!) - Create shapes with more vertices!
 * [Line](https://github.com/BhavyeMathur/goopylib/wiki/Lines-&-Curved-Lines!) - Create Lines!
-* [Arc] (To-Do) - Create Arcs!
+* [Arc](https://github.com/BhavyeMathur/goopylib/wiki/Arcs-&-Solid-Arcs!) - Create Arcs!
 * [Image](https://github.com/BhavyeMathur/goopy/wiki/The-Image-Class) - Built on top of PIL.
 * [Text](https://github.com/BhavyeMathur/goopy/wiki/This-is-Text) - Use this to add text to your application and customize the font, colour, style, and more!
 * [Entry](https://github.com/BhavyeMathur/goopy/wiki/Entries-for-User-Inputs) - Need an input from the user? Use this.
