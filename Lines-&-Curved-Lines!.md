@@ -192,4 +192,4 @@ while True:
     window.update_win()
 ```
 
-Now you may notice that my graph doesn't contain a line with the Hermite interpolation and this is because this is slightly different. If you use the Hermite interpolation, you CAN (not required) supply 2 other variables: `bias` (default 0) and `tension` default (1) which also dictate how the curve looks. 
+Now you may notice that my graph doesn't contain a line with the Hermite interpolation and this is because this is slightly different. If you use the Hermite interpolation, you CAN (not required) supply 2 other variables: `bias` (default `0`) and `tension` (default `1`) which also dictate how the curve looks. 
