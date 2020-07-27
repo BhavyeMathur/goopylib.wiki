@@ -92,9 +92,6 @@ undraw_obstacles()
 
 ```python
 enable_obstacles()
-```
-
-```python
 disable_obstacles()
 ```
 
@@ -147,9 +144,6 @@ undraw_movement_lines()
 
 ```python
 enable_movement_lines()
-```
-
-```python
 disable_movement_lines()
 ```
 
@@ -169,9 +163,6 @@ move(dx, dy, align="center")
 
 ```python
 move_y(dy, align="center")
-```
-
-```python
 move_x(dx, align="center")
 ```
 
@@ -181,9 +172,6 @@ move_to(x, y, align="center")
 
 ```python
 move_to_y(y, align="center")
-```
-
-```python
 move_to_x(x, align="center")
 ```
 
@@ -217,9 +205,6 @@ set_rotation(r, sampling="bicubic", center=None)
 
 ```python
 skew_x(scale, sampling="bicubic", align="center")
-```
-
-```python
 skew_y(scale, sampling="bicubic", align="center")
 ```
 
@@ -250,21 +235,14 @@ glide(dx, dy, time, easing_x, easing_y=None, allow_duplicate, duplicates_metric)
 
 ```python
 glide_x(dx, time, easing, allow_duplicate, duplicates_metric)
-```
-
-```python
 glide_y(dy, time, easing, allow_duplicate, duplicates_metric)
 ```
 
 ```python
 glide_to(x, y, time, easing_x, easing_y=None, allow_duplicate, duplicates_metric)
 ```
-
 ```python
 glide_to_x(x, time, easing, allow_duplicate, duplicates_metric)
-```
-
-```python
 glide_to_y(y, time, easing, allow_duplicate, duplicates_metric)
 ```
 
@@ -275,9 +253,6 @@ glide_to_point(p, time, easing_x, easing_y, allow_duplicate, duplicates_metric)
 #### Rotating Animations
 ```python
 animate_rotate(dr, time, easing, allow_duplicate, duplicates_metric)
-```
-
-```python
 animate_set_rotation(r, time, easing, allow_duplicate, duplicates_metric)
 ```
 
@@ -285,25 +260,16 @@ animate_set_rotation(r, time, easing, allow_duplicate, duplicates_metric)
 
 ```python
 animate_change_fill(colour_change, time, easing, allow_duplicate, duplicates_metric)
-```
-
-```python
 animate_set_fill(end_colour, time, easing, allow_duplicate, duplicates_metric)
 ```
 
 ```python
 animate_change_outline(colour_outline, time, easing, allow_duplicate, duplicates_metric)
-```
-
-```python
 animate_set_outline(end_colour, time, easing, allow_duplicate, duplicates_metric)
 ```
 
 ```python
 animate_change_outline_width(width_change, time, easing, allow_duplicate, duplicates_metric)
-```
-
-```python
 animate_set_outline_width(width_change, time, easing, allow_duplicate, duplicates_metric)
 ```
 
@@ -311,9 +277,6 @@ animate_set_outline_width(width_change, time, easing, allow_duplicate, duplicate
 
 ```python
 animate_skew_x(skew_change, time, easing, allow_duplicate, duplicates_metric)
-```
-
-```python
 animate_skew_y(skew_change, time, easing, allow_duplicate, duplicates_metric)
 ```
 
@@ -325,17 +288,11 @@ animate_skew(skew_change_x, skew_change_y, time, easing_x, easing_y=None, allow_
 
 ```python
 animate_change_contrast(contrast_change, time, easing, allow_duplicate, duplicates_metric)
-```
-
-```python
 animate_set_contrast(contrast, time, easing, allow_duplicate, duplicates_metric)
 ```
 
 ```python
 animate_change_blur(blur_change, time, easing, allow_duplicate, duplicates_metric)
-```
-
-```python
 animate_set_blur(blur, time, easing, allow_duplicate, duplicates_metric)
 ```
 
@@ -407,10 +364,7 @@ get_tag()
 ```
 
 ```python
-is_x_looping_allowed()
-```
-
-```python
+is_x_looping_allowed(
 is_y_looping_allowed()
 ```
 
