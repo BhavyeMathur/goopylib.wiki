@@ -19,40 +19,37 @@ while True:
 draw(graphwin=None)
 ```
 
-This draws the GraphicsObject onto the graphwin (a `GraphWin` object) provided. If no argument is provided, the object is drawn on the last GraphWin created. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This draws the GraphicsObject onto the graphwin (a `GraphWin` object) provided. If no argument is provided, the object is drawn on the last 
+GraphWin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;created. 
 
-* If the GraphWin is closed, this returns itself and does nothing. 
-* If the object is already drawn, this undraws the object and draws it again. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - If the GraphWin is closed, this returns itself and does nothing. 
+<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - If the object is already drawn, this undraws the object and draws it again. 
 
-When objects are drawn, they will be drawn in front of other objects but objects on higher layers will still remain in front. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When objects are drawn, they will be drawn in front of other objects but objects on higher layers will still remain in front. 
 
-The `id` variable references the Tkinter object inside the GraphWin's objects. To access the Tkinter object, you must use `window.items[obj.id]` where `window` is a `GraphWin` object and `obj` is a `GraphicsObject`
-
-***
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The `id` variable references the Tkinter object inside the GraphWin's objects. To access the Tkinter object, you must use 
+`window.items[obj.id]` where &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`window` is a `GraphWin` object and `obj` is a `GraphicsObject`
 
 ```python
 undraw(set_blinking=False)
 ```
 
-Undraws (hides) the GraphicsObject but does not destroy it. If you want to permanently get rid of an object (advisable because it clears memory), use the `destroy()` function. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Undraws (hides) the GraphicsObject but does not destroy it. If you want to permanently get rid of an object (advisable because it clears memory), use the &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`destroy()` function. 
 
-The `set_blinking` argument (`bool`) controls whether the object stops its blinking animation when undrawn. This is mainly used internally but can be used in your programs too. If `True`, the blinking stops.
-
-*** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The `set_blinking` argument (`bool`) controls whether the object stops its blinking animation when undrawn. This is mainly used internally but can be used &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in your programs too. If `True`, the blinking stops.
 
 ```python
 redraw()
 ```
 
-If the object is drawn, this undraws the object then draws it again. If the object is not drawn, this just returns itself. When redrawn, the object doesn't stop its blinking animation (the internal undraw function's `set_blinking` argument is False)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If the object is drawn, this undraws the object then draws it again. If the object is not drawn, this just returns itself. When redrawn, the object doesn't stop &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;its blinking animation (the internal undraw function's `set_blinking` argument is False)
 
 ```python
-destroy()
+destroy()  # Internally, this is Tkinter's Canvas.destroy_item() function
 ```
 
-Similar to the `undraw()` function except this is better if you want to never again use the object as this clears the memory and doesn't slow down the program. 
-
-Internally, this is Tkinter's `Canvas.destroy_item()` function. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Similar to the `undraw()` function except this is better if you want to never again use the object as this clears the memory and doesn't slow down the &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;program. 
 
 ### Layering Functions
 
