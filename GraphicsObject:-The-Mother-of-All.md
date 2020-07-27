@@ -1,20 +1,58 @@
-# All GraphicsObject functions:
+# All GraphicsObject function
+
+All functions (except getters) return `self` which means you can multiple functions on the same line:
 
 ```python
-draw(graphwin=None, _internal_call=False)
+from goopylib.objects.imports import *
+
+window = GraphWin("GraphicsObject Example Window", width=500, height=500)
+
+# Multiple functions on the same line
+rect = Rectangle(Point(70, 170), Point(300, 300)).glide_x(140, time=1).animate_blinking(0.2).draw(window)
+while True:
+    window.update_win()
 ```
+
+### Drawing functions
+
+```python
+draw(graphwin=None)
+```
+
+This draws the GraphicsObject onto the graphwin (a `GraphWin` object) provided. If no argument is provided, the object is drawn on the last GraphWin created. 
+
+* If the GraphWin is closed, this returns itself and does nothing. 
+* If the object is already drawn, this undraws the object and draws it again. 
+
+When objects are drawn, they will be drawn in front of other objects but objects on higher layers will still remain in front. 
+
+The `id` variable references the Tkinter object inside the GraphWin's objects. To access the Tkinter object, you must use `window.items[obj.id]` where `window` is a `GraphWin` object and `obj` is a `GraphicsObject`
+
+***
 
 ```python
 undraw(set_blinking=False)
 ```
 
+Undraws (hides) the GraphicsObject but does not destroy it. If you want to permanently get rid of an object (advisable because it clears memory), use the `destroy()` function. 
+
+The `set_blinking` argument (`bool`) controls whether the object stops its blinking animation when undrawn. This is mainly used internally but can be used in your programs too. If `True`, the blinking stops.
+
+*** 
+
 ```python
 redraw()
 ```
 
+If the object is drawn, this undraws the object then draws it again. If the object is not drawn, this just returns itself. When redrawn, the object doesn't stop its blinking animation (the internal undraw function's `set_blinking` argument is False)
+
 ```python
 destroy()
 ```
+
+Similar to the `undraw()` function except this is better if you want to never again use the object as this clears the memory and doesn't slow down the program. 
+
+Internally, this is Tkinter's `Canvas.destroy_item()` function. 
 
 ### Layering Functions
 
@@ -23,9 +61,22 @@ move_up_layer(layers=1)
 move_down_layer(layers=1)
 ```
 
+> `layers` - number of layers to move the object `int >= 0 `
+
+By default, every GraphicsObject is on layer 0 (this can be set while creating the object) and these functions move the objects up or down. Objects on higher layers are drawn in front of objects with lower levels.
+
+* It is recommended that you only use as many layers as are required and not arbitrary numbers like 1000 to improve performance. 
+* If while moving the layers down the new layer is less than 0, it sets the object's layer to 0. 
+
 ```python
 set_layer(layer=0)
 ```
+
+> `layer` - the layers to set for the object `int >= 0 `
+
+Sets the layer of the object to the one specified. 
+
+***
 
 ```python
 set_clickable(clickable=True)
@@ -37,7 +88,7 @@ set_draggable(draggable_x=True, draggable=None, callback_x=None, callback_y=None
 
 ```python
 set_draggable_x(draggable=True, callback=None)
-set_draggable_y(draggable=True, callback=None)
+set_draggable_y(draggable=True, callback=None) 
 ```
 
 ```python
@@ -371,10 +422,13 @@ is_y_looping_allowed()
 ```python
 check_is_gliding()
 check_is_rotating()
+```
+```python
 check_is_animating_fill()
 check_is_animating_outline()
 check_is_animating_outline_width()
-
+```
+```python
 check_is_skewing()
 check_is_animating_contrast()
 check_is_animating_blur()
@@ -385,10 +439,13 @@ check_is_animating()
 ```python
 gliding_time_left()
 rotating_time_left()
+```
+```python
 animating_fill_time_left()
 animating_outline_time_left()
 animating_outline_width_time_left()
-
+```
+```python
 skewing_time_left()
 animating_contrast_time_left()
 animating_blur_time_left()
