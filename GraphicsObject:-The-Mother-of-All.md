@@ -48,7 +48,7 @@ If the object is drawn, this undraws the object then draws it again. If the obje
 destroy()  # Internally, this is Tkinter's Canvas.destroy_item() function
 ```
 
-Similar to the `undraw()` function except this is better if you want to never again use the object as this clears the memory and doesn't slow down the program. 
+Similar to the `undraw()` function except this is better as this clears the memory and doesn't slow down the program with many objects. An Object can still be drawn to a window after it has been destroyed. 
 
 ### Layering Functions
 
@@ -63,6 +63,7 @@ By default, every GraphicsObject is on layer 0 (this can be set while creating t
 
 * It is recommended that you only use as many layers as are required and not arbitrary numbers like 1000 to improve performance. 
 * If while moving the layers down the new layer is less than 0, it sets the object's layer to 0. 
+* Unless you have a need to use this, keep all objects on the default layer (0)
 
 ```python
 set_layer(layer=0)
@@ -70,7 +71,7 @@ set_layer(layer=0)
 
 > `layer` - the layers to set for the object `int >= 0 `
 
-Sets the layer of the object to the one specified. 
+Sets the layer of the object to the one specified.
 
 ***
 
@@ -82,10 +83,22 @@ set_clickable(clickable=True)
 set_draggable(draggable_x=True, draggable=None, callback_x=None, callback_y=None)
 ```
 
+> `draggable_x` - can the user drag the object in the x-direction? `bool` <br>
+> `draggable_y` - can the user drag the object in the y-direction? `bool` or `None`. If none, this is set to the same as `draggable_x`.
+
+> `callback_x` or `y` - what function to call when the user drags the object, not recommended. `callable` or `None`
+
+This function determines whether the object can be dragged around the window using the mouse. This can be useful in cases where you may want the user to drag and drop objects. 
+
 ```python
 set_draggable_x(draggable=True, callback=None)
 set_draggable_y(draggable=True, callback=None) 
 ```
+
+> `draggable` - can the user drag the object along the respective axis? `bool` <br>
+> `callback` - what function to call when the user drags the object, not recommended. `callable` or `None`
+
+Similar to the function above except specific to only 1 axis. 
 
 ```python
 set_selected(selected=True)
@@ -460,5 +473,4 @@ get_tagged_object(tag)
 ```python
 check_animation_exists(animations, check_animation, duplicates_metric=("Time", "Initial", "Change"))
 ```
-
 
