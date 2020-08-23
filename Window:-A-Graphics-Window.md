@@ -1,26 +1,26 @@
 ## The Basics
 
-The GraphWin is what you use to draw objects on top of and internally, it is an implementation of a Tkinter TopLevel Canvas. It creates a window that you can customize a lot of options with but before we get to that, let us take a look at the basics. Here is how you create a window:
+The Window is what you use to draw objects on top of and internally, it is an implementation of a Tkinter TopLevel Canvas. It creates a window that you can customize a lot of options with but before we get to that, let us take a look at the basics. Here is how you create a window:
 
 ```python
 # This is how to import only the GraphWin
-#from goopylib.GraphWin import GraphWin
+#from goopylib.Window import Window
 
 # This imports all the modules in Goopy
 from goopylib.imports import *
 
-window = GraphWin(title="This is a window!", width=500, height=500)
+window = Window(title="This is a window!", width=500, height=500)
 
 # This acts as the mainloop
 while True:
     update(24)  # Update at a rate of 24 FPS
 ```
 
-This should output a white window with a width & height of 500 pixels. To draw on objects on the GraphWin, we use the ```draw``` function which is implemented in every GraphicsObject.
+This should output a white window with a width & height of 500 pixels. To draw on objects on the Window , we use the ```draw``` function which is implemented in every GraphicsObject.
 
 ```python
 # Place this code before the while loop if you want to draw the Rectangle at the start
-rect = Rectangle(Point(100, 100), Point(400, 400)).draw(window)  # Here, we pass the variable with the GraphWin
+rect = Rectangle(Point(100, 100), Point(400, 400)).draw(window)  # Here, we pass the variable with the Window
 ```
 
 Now, let's try creating a program that detects if the rectangle has been clicked:
