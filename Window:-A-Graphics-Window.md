@@ -3,10 +3,10 @@
 The Window is what you use to draw objects on top of and internally, it is an implementation of a Tkinter TopLevel Canvas. It creates a window that you can customize a lot of options with but before we get to that, let us take a look at the basics. Here is how you create a window:
 
 ```python
-# This is how to import only the GraphWin
+# This is how to import only the Window
 #from goopylib.Window import Window
 
-# This imports all the modules in Goopy
+# This imports all the modules in Goopylib
 from goopylib.imports import *
 
 window = Window(title="This is a window!", width=500, height=500)
@@ -40,9 +40,9 @@ while True:
 ***
 
 
-## GraphWin options
+## Window options
 
-The GraphWin has several customizable options which are listed here. You can set these functions while creating the GraphWin like the example showed with the title, width, and height.
+The Window has several customizable options which are listed here. You can set these functions while creating the Window like the example shown with the title, width, and height.
 
 1. `title` - the title of the window (`string`)
 
@@ -64,9 +64,9 @@ It is recommended that `autoflush` is `False` and that you update the window man
 12. ```border_relief``` - the relief of the window border (```string```, see [Relief List] (To-Do))
 13. ```border_width``` -  width of the border in pixels (```integer``` or ```float```)
 
-## GraphWin Functions List
+## Window Functions List
 
-This is a list of all the functions in the GraphWin.
+This is a list of all the functions in the Window.
 
 #### Important Functions
 
@@ -180,14 +180,14 @@ These resizable values are `True` by default
 4. `save_canvas` - Saves a snapshot of the window (doesn't work properly yet)
 
 
-## Autoflush in the GraphWin
+## Autoflush in the Window
 
-It is recommended that the ```autoflush``` parameter of the GraphWin is ```False``` and we can demonstrate why using a simple example:
+It is recommended that the ```autoflush``` parameter of the Window is ```False``` and we can demonstrate why using a simple example:
 
 ```python
 from goopylib.imports import *
 
-window = GraphWin(title="This is a window!", width=500, height=500)  # Autoflush defaults to True
+window = Window(title="This is a window!", width=500, height=500)  # Autoflush defaults to True
 
 rect = Rectangle(Point(10, 230), Point(50, 270)).draw(window)
 rect.glide(dx=200, time=2) # This makes the Rectangle slowly move across the screen 200 pixels in 2 seconds
@@ -201,7 +201,7 @@ Now compare this code to
 ```python
 from goopylib.imports import *
 
-window = GraphWin(title="This is a window!", width=500, height=500, autoflush=False)
+window = Window(title="This is a window!", width=500, height=500, autoflush=False)
 
 rect = Rectangle(Point(10, 230), Point(50, 270)).draw(window)
 rect.glide_x(dx=200, time=2) # This makes the Rectangle slowly move across the screen horizontally (x) 200 pixels in 2 seconds
