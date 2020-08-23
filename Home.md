@@ -8,7 +8,7 @@ Anyways, let's get started. This graphics library is object-orientated and is di
 
 The Compound classes, as their name suggest, are made from 1 or more Primitive class. Take Buttons - you can make a button from any Primitive class. Do you want to make a polygon a button? a circle? an image? go ahead. Similarly, for classes like the Checkbox & Radiobuttons, you can either supply a Primitive object and create a Checkbox or Radiobutton out of them... or you could also supply a Button!
 
-The other classes aren't exactly Graphics Objects, they just sort of help with creating the Graphics Objects. This would include the GraphWin which helps you draw objects on top, or the Point class which helps you position objects. 
+The other classes aren't exactly Graphics Objects, they just sort of help with creating the Graphics Objects. This would include the Window class which helps you draw objects on top, or the Point class which helps you position objects. 
 
 ### Primitive Classes
 
@@ -33,17 +33,17 @@ The other classes aren't exactly Graphics Objects, they just sort of help with c
 
 ### Other Classes
 
-* [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window) - This creates a window for you to draw the other objects on
+* [Window](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window) - This creates a window for you to draw the other objects on
 * [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!) - This helps position the objects on the window
 
 ## Lists of Objects: 
 
-There are a lot of options that you can specify in Goopy and so, to make it easier for everyone to get an idea of what they are, here is some documentation containing examples and lists of options:
+There are a lot of options that you can specify in Goopylib and so, to make it easier for everyone to get an idea of what they are, here is some documentation containing examples and lists of options:
 
 * [Mouse Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
 * [Colours in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!)
 
-But, Goop is not limited to just this. This next part might not be for everyone, but if you ever require vector graphic functions or easing for your animations, Goopy provides mathematical functions for help with animations and vector graphics:
+But, goopylib is not limited to just this. This next part might not be for everyone, but if you ever require vector graphic functions or easing for your animations, goopylib provides mathematical functions for help with animations and vector graphics:
 
 ## Mathematical Functions
 
