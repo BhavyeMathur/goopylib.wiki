@@ -36,7 +36,7 @@ The other classes aren't exactly Graphics Objects, they just sort of help with c
 * [Window](https://github.com/BhavyeMathur/goopy/wiki/Window:-A-Graphics-Window) - This creates a window for you to draw the other objects on
 * [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!) - This helps position the objects on the window
 
-## Lists of Objects: 
+## Lists of Options: 
 
 There are a lot of options that you can specify in Goopylib and so, to make it easier for everyone to get an idea of what they are, here is some documentation containing examples and lists of options:
 
@@ -48,8 +48,15 @@ But, goopylib is not limited to just this. This next part might not be for every
 ## Mathematical Functions
 
 * [Easing Functions](https://github.com/BhavyeMathur/goopylib/wiki/Easing-Functions)
-* [Bezier Curves & Related](https://github.com/BhavyeMathur/goopylib/wiki/Bezier-Curve-Function)
+* [Bezier Curves](https://github.com/BhavyeMathur/goopylib/wiki/Bezier-Curve-Function)
 * [B-Splines](https://github.com/BhavyeMathur/goopylib/wiki/B-Spline-Curves)
+
+* [Polygon Triangulation]
+* [Interpolation Functions]
+
+## Sounds in Goopylib
+
+* [Sound Class]
 
 # Installation
 
