@@ -4,7 +4,7 @@
 
 ## Important Classes
 
-* [GraphWin](https://github.com/BhavyeMathur/goopy/wiki/GraphWin:-A-Graphics-Window)
+* [Window](https://github.com/BhavyeMathur/goopy/wiki/Window:-A-Graphics-Window)
 * [Point](https://github.com/BhavyeMathur/goopy/wiki/Make-a-Point-Please!)
 
 ## Graphics Objects
