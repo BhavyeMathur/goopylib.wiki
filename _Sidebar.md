@@ -42,7 +42,7 @@
 ## Lists of Options
 
 * [Mouse Cursors](https://github.com/BhavyeMathur/goopylib/wiki/List-of-Cursors)
-* [Colours](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!)
+* [Colours](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopylib!)
 
 # **New & Planned Features**
 
