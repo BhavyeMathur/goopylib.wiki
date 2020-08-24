@@ -41,7 +41,7 @@ The other classes aren't exactly Graphics Objects, they just sort of help with c
 There are a lot of options that you can specify in Goopylib and so, to make it easier for everyone to get an idea of what they are, here is some documentation containing examples and lists of options:
 
 * [Mouse Cursors](https://github.com/BhavyeMathur/goopy/wiki/List-of-Cursors)
-* [Colours in Goopy](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopy!)
+* [Colours in Goopylib](https://github.com/BhavyeMathur/goopylib/wiki/Colours-in-Goopylib!)
 
 But, goopylib is not limited to just this. This next part might not be for everyone, but if you ever require vector graphic functions or easing for your animations, goopylib provides mathematical functions for help with animations and vector graphics:
 
