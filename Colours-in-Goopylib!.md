@@ -1,11 +1,11 @@
-Colour is very important to make a good looking application and so I've compiled a list of colours that Goopy provides by default and how can create your own. 
+Colour is very important to make a good looking application and so I've compiled a list of colours that goopylib provides by default and how can create your own. 
 
-Goopy takes a large turn from libraries like Tkinter where the colour 'green' refers to the highly saturated ![rgb(0, 255, 0)](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/00ff00.png) or red being ![rgb(255, 0, 0)](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/ff0000.png). In truth, these colours look horrible and are very rarely useful while making applications.
+Goopylib takes a large turn from libraries like Tkinter where the colour 'green' refers to the highly saturated ![rgb(0, 255, 0)](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/00ff00.png) or red being ![rgb(255, 0, 0)](https://github.com/BhavyeMathur/goopylib/blob/master/Documentation/Colours/ff0000.png). In truth, these colours look horrible and are very rarely useful while making applications.
 
 ***
 ## Colour Functions
 
-Whenever I used Goopy for a project, I made sure to add good-looking colours to the colours.py file. Let's take a look at this simple program which I used for taking images of colours with text on them for this very Wiki:
+Whenever I used goopylib for a project, I made sure to add good-looking colours to the colours.py file. Let's take a look at this simple program which I used for taking images of colours with text on them for this very Wiki:
 
 ```python
 from goopylib.objects.imports import *
@@ -26,7 +26,7 @@ Here you can replace the numbers inside ```ColourRGB(r, g, b)``` to anything bet
 
 ### Other Colour Formats
 
-But, perhaps you aren't familiar with RGB? Goopy also provides other colour formats that you can use:
+But, perhaps you aren't familiar with RGB? Goopylib also provides other colour formats that you can use:
 
 ```python
 colour_rgb = ColourRGB(255, 0, 0)
@@ -38,7 +38,7 @@ These will all give you the same results. Take note that you can only enter valu
 
 ### Random Colours
 
-Another function Goopy has is very simple - ```RandomColourRGB()```. And it does exactly that! It gives you a random colour:
+Another function goopylib has is ```RandomColourRGB()```. And it does exactly that! It gives you a random colour:
 
 ```python
 rand_rgb = RandomColourRGB()  # Returns a Random RGB Colour
@@ -71,7 +71,7 @@ rand_cmyk = RandomColourCMYK(c=56, k=90)  # The M & K are randomized
 
 ### Colour Gradients
 
-Goopy offers two functions called ```ColourGradient()``` and ```ColourGradient2D()```. These functions take colours as an input and return a list of colours that form a gradient between them. Here is a very simple implementation of this:
+Goopylib offers two functions called ```ColourGradient()``` and ```ColourGradient2D()```. These functions take colours as an input and return a list of colours that form a gradient between them. Here is a very simple implementation of this:
 
 ```python
 number_of_divisions = 17  # This specifies how many colours to put between the start & end
@@ -102,7 +102,7 @@ Now look at this 2D Gradient where we have reduced the size of the rectangles so
 from goopylib.objects.imports import *
 from goopylib.colours import *
 
-window = GraphWin("Test Window", width=800, height=800)
+window = Window("Test Window", width=800, height=800)
 
 rect_size = 5
 gap = 0
@@ -132,7 +132,7 @@ Now also note in both of these examples, we have given the gradient random colou
 
 ## Maths with Colours
 
-Let's say you wanted to do some math with colours... for whatever project that might require that. Well, colours in Goopy are compatible with two different types of math: with Floats or Integers, and with other Colours. 
+Let's say you wanted to do some math with colours... for whatever project that might require that. Well, colours in Goopylib are compatible with two different types of math: with Floats or Integers, and with other Colours. 
 
 Let's take a look at a simple colour, and add a bit of red to it:
 
@@ -143,7 +143,7 @@ redder_colour = red_colour + ColourRGB(50, 0, 0)
 print(redder_colour)
 ```
 
-This code will output: ```#e10000``` and this is clearly in the hex format. This is how Goopy returns colours by default, to show us the output in RGB, we can use:
+This code will output: ```#e10000``` and this is clearly in the hex format. This is how Goopylib returns colours by default, to show us the output in RGB, we can use:
 
 ```python
 print(redder_colour.rgb())
@@ -160,7 +160,7 @@ new_colour = green_colour + 50
 print(new_colour.rgb())
 ```
 
-This outputs ```rgb 50, 50, 200```. When operating with integers (or floats) and colours, the operation is performed with every RGB value in the colour with the integer. When performing operations with colours on other colours, the operation is performed with the red value of the first colour and the second colour, the blue value of the first and second, and the same for green. 
+This outputs `rgb 50, 50, 200`. When operating with integers (or floats) and colours, the operation is performed with every RGB value in the colour with the integer. When performing operations with colours on other colours, the operation is performed with the red value of the first colour and the second colour, the blue value of the first and second, and the same for green. 
 
 The exception to this are the right-shift (```>>```) and left-shift (```<<```) operators. When performed with integers, the RGB values of the colours shift to the given directions:
 
@@ -171,16 +171,16 @@ green = blue << 2
 print(green.rgb())
 ```
 
-This outputs ```rgb 255, 0, 0``` and as you can see, it has shifted the blue value 2 places to the left and the same with the green & red value though you cannot see these as they are both 0.
+This outputs `rgb 255, 0, 0` and as you can see, it has shifted the blue value 2 places to the left and the same with the green & red value though you cannot see these as they are both 0.
 
-A useful operator to remember is `-`. Not subtraction, but negation. Negative colours are simply just inverted colours. So negating Black would give you White:
+A useful operator to remember is `-`. Not subtraction, but a negation. Negative colours are simply just inverted colours. So negating Black would give you White:
 
 ```python
 black = ColourRGB(0, 0, 0)
 white = -black
 ```
 
-You should also remember that if an operation is performed on the colour and the values exceed 255 in the RGB format, then that value is set to 255 and if the value becomes negative, it is set to 0. If a float value occurs (such as in division), the ```int()``` of that is taken.
+You should also remember that if an operation is performed on the colour and the values exceed 255 in the RGB format, then that value is set to 255 and if the value becomes negative, it is set to 0. If a float value occurs (such as in division), the `int()` of that is taken.
 
 The operations defined for colours are: ```+, -, *, /, **, //, %, <<, >>, ^, &, |, ~```
 
@@ -189,7 +189,7 @@ You can also use certain Python functions & operators: ```abs(), bool(), bytes()
 ***
 ## A List of Colours
 
-Just to get you started, here is a list of predefined colours in Goopy with their names. If you want to help out Goopy by defining more colours for others to use, download the ```colour.py``` file and find the location where all the colours are defined (line 343), and add your colours!
+Just to get you started, here is a list of predefined colours in goopylib with their names. If you want to help out goopylib by defining more colours for others to use, download the ```colour.py``` file and find the location where all the colours are defined (line 343), and add your colours!
 
 #### Blacks, Greys, & Whites
 
