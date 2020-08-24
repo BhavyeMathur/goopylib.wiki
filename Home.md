@@ -22,6 +22,8 @@ from goopylib.sound.imports import *
 from goopylib.physics.imports import *
 ```
 
+Next, look at how you create a [window](https://github.com/BhavyeMathur/goopy/wiki/Window:-A-Graphics-Window) with goopylib.
+
 ## Graphics Objects
 
 This graphics library is object-orientated and is divided into the classes linked to below. I categorize these classes into 3 sections: Primitive, Compound, and Other. Primitive classes are the most basic classes; all the compound classes require them to work. These would include the most basic geometrical shapes like Polygons & Ellipses and slightly more complex widgets and objects such as Images & Entries. 
