@@ -7,12 +7,13 @@ from goopylib.Window import Window  # importing only the Window
 
 window = Window(title="This is a window!", width=500, height=500)
 
-# This acts as the mainloop
-while True:
-    update(24)  # Update at a rate of 24 FPS
+while True:  # This acts as the mainloop
+    window.update_win()  # Update the window
 ```
 
 This should output a white window with a width & height of 500 pixels. To draw on objects on the Window , we use the ```draw``` function which is implemented in every GraphicsObject.
+
+![Window Screenshot](https://raw.githubusercontent.com/BhavyeMathur/goopylib/master/Documentation/Window/WindowCreation.png)
 
 ```python
 # Place this code before the while loop if you want to draw the Rectangle at the start
