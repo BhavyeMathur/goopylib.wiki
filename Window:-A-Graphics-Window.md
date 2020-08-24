@@ -179,6 +179,27 @@ These resizable values are `True` by default
 3. `update()` - Updates the window (not recommended, use `update_win()` instead)
 4. `save_canvas()` - Saves a snapshot of the window (doesn't work properly yet)
 
+#### Undraw & Destroy Functions
+
+These functions undraw specific/all the graphics objects present on the window.
+
+1. `undraw_all()`
+2. `undraw_all_instances(obj)` - Undraws all objects which are the same type as that of `obj`
+3. `undraw_all_lines()`
+4. `undraw_all_circles()`
+5. `undraw_all_rectangles()`
+6. `undraw_all_ovals()`
+7. `undraw_all_images()`
+
+These functions destroy specific/all objects on the window. 
+
+1. `destroy_all()`
+2. `destroy_all_instances(obj)`
+3. `destroy_all_lines()`
+4. `destroy_all_circles()`
+5. `destroy_all_rectangles()`
+6. `destroy_all_ovals()`
+7. `destroy_all_images()`
 
 ## Autoflush in the Window
 
