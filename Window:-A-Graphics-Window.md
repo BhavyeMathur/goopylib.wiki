@@ -17,8 +17,11 @@ This should output a white window with a width & height of 500 pixels. To draw o
 
 ```python
 # Place this code before the while loop if you want to draw the Rectangle at the start
-rect = Rectangle(Point(100, 100), Point(400, 400)).draw(window)  # Here, we pass the variable with the Window
+# Make sure you import the Rectangle & Point classes
+rect = Rectangle(Point(100, 100), Point(400, 400)).draw(window)  # Here, we pass the variable which references the Window
 ```
+
+![Window with Rectangle](https://raw.githubusercontent.com/BhavyeMathur/goopylib/master/Documentation/Window/WindowRectangle.png)
 
 Now, let's try creating a program that detects if the rectangle has been clicked:
 
