@@ -177,7 +177,7 @@ These resizable values are `True` by default
 1. `plot(x, y, colour)` - Plots a pixel at `x, y` with a colour (defaults to `BLACK`)
 2. `flush()` - Updates the drawing on the window (not recommended, use `update_win()` instead)
 3. `update()` - Updates the window (not recommended, use `update_win()` instead)
-4. `save_canvas` - Saves a snapshot of the window (doesn't work properly yet)
+4. `save_canvas()` - Saves a snapshot of the window (doesn't work properly yet)
 
 
 ## Autoflush in the Window
