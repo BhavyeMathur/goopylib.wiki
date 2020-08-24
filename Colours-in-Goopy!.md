@@ -11,7 +11,7 @@ Whenever I used Goopy for a project, I made sure to add good-looking colours to 
 from goopylib.objects.imports import *
 from goopylib.colours import *  # This is how you import colours
 
-window = GraphWin("Test Window", width=150, height=110)
+window = Window("Test Window", width=150, height=110)
 
 colour = ColourRGB(255, 0, 0)  # Set the colour here
 
