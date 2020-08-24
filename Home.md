@@ -6,14 +6,20 @@ Let's start by importing goopylib into our code. There are quite a few ways to d
 
 ```python
 from goopylib.imports import *  # Imports Everything in the Package
+```
 
+However, you may not need to use everything in goopylib. In which case, you can import all the important objects like so:
+```python
 # Imports all GraphicsObjects, and the Point & Window class. 
 from goopylib.objects.imports import *  # Omits the Maths, Sound, & Physics subpackages as well as styles & colours
+```
 
+If you need access to certain subpackages, these can be used:
+
+```python
 from goopylib.math.imports import *  # Everything from goopylib subpackages
 from goopylib.sound.imports import * 
 from goopylib.physics.imports import *
-
 ```
 
 ## Graphics Objects
