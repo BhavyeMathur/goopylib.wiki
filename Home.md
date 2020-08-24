@@ -2,9 +2,23 @@
 
 I have tried to make this documentation as comprehensive and easy to understand as I could. If there are any questions, feel free to mail me at the address provided in the footer or post an issue on the issues tab. 
 
+Let's start by importing goopylib into our code. There are quite a few ways to do this:
+
+```python
+from goopylib.imports import *  # Imports Everything in the Package
+
+# Imports all GraphicsObjects, and the Point & Window class. 
+from goopylib.objects.imports import *  # Omits the Maths, Sound, & Physics subpackages as well as styles & colours
+
+from goopylib.math.imports import *  # Everything from goopylib subpackages
+from goopylib.sound.imports import * 
+from goopylib.physics.imports import *
+
+```
+
 ## Graphics Objects
 
-Anyways, let's get started. This graphics library is object-orientated and is divided into the classes linked to below. I categorize these classes into 3 sections: Primitive, Compound, and Other. Primitive classes are the most basic classes; all the compound classes require them to work. These would include the most basic geometrical shapes like Polygons & Ellipses and slightly more complex widgets and objects such as Images & Entries. 
+This graphics library is object-orientated and is divided into the classes linked to below. I categorize these classes into 3 sections: Primitive, Compound, and Other. Primitive classes are the most basic classes; all the compound classes require them to work. These would include the most basic geometrical shapes like Polygons & Ellipses and slightly more complex widgets and objects such as Images & Entries. 
 
 The Compound classes, as their name suggest, are made from 1 or more Primitive class. Take Buttons - you can make a button from any Primitive class. Do you want to make a polygon a button? a circle? an image? go ahead. Similarly, for classes like the Checkbox & Radiobuttons, you can either supply a Primitive object and create a Checkbox or Radiobutton out of them... or you could also supply a Button!
 
