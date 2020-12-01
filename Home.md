@@ -80,10 +80,18 @@ But, goopylib is not limited to just this. This next part might not be for every
 
 * [Sound Class]
 
-# Installation
 
-To-Do
+***
 
-# New Features!
 
-To-Do
+# goopylib Contribution Notes
+
+### goopylib.objects
+### goopylib.math
+### goopylib.sound
+### goopylib.applications
+### goopylib.sound
+
+### goopylib
+
+* [colours.c](https://github.com/BhavyeMathur/goopylib/wiki/Contribution-Notes:-colours.c)
