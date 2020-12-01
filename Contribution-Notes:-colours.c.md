@@ -143,7 +143,7 @@ static PyMemberDef Colour_members[] = {
     {NULL}
 };
 ```
-Every attribute here contains 5 elements: name, datatype, variable name, TODO, and its docstring. The `{NULL}` at the end marks the end of all attributes.
+Every attribute here contains 5 elements: name, datatype, variable name, access flag, and its docstring. The `{NULL}` at the end marks the end of all attributes.
 
 #### 5. Add Module Initialization Code
 
