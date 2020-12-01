@@ -10,6 +10,7 @@ You may want to create a new colour type or another custom type to use in the C 
 2. Create the function which creates a new instance of the type
 3. Create the function which initializes a new instance
 4. Define the `tp_slots` of the type
+5. Add the class build code to the `PyMODINIT_FUNC` function
 
 ### Detailed Steps
 
@@ -28,7 +29,7 @@ The `red, green, blue` variables are defined for all colour objects while the 7-
 
 The code ends with the name of the class, `ColourHSV`.
 
-#### 2. Create the type's instance creation function
+#### 2. Create the type's instance creation function. [Reference](https://docs.python.org/3/extending/newtypes_tutorial.html#adding-data-and-methods-to-the-basic-example). 
 
 ```c
 static PyObject* ColourHSV_new(PyTypeObject *type, PyObject *args, PyObject*kwds) {
@@ -57,7 +58,7 @@ self = (ColourHSV *) type->tp_alloc(type, 0);
 
 and set the variable `self` to its value. Checking `if (self != NULL)` ensures that no error occurred after which we define the default values for the variables of the class. Finally, the code returns `self`, essentially giving back the object.
 
-#### 3. Create the type's initialization creation function
+#### 3. Create the type's initialization creation function. [Reference](https://docs.python.org/3/extending/newtypes_tutorial.html#adding-data-and-methods-to-the-basic-example). 
 
 ```c
 static int ColourHSV_init(ColourHSV *self, PyObject *args, PyObject *kwds) {
@@ -81,6 +82,20 @@ static int ColourHSV_init(ColourHSV *self, PyObject *args, PyObject *kwds) {
     return 0;
 }
 ```
+
+This code is incredibly important so let's step through it carefully. It is called whenever someone creates a new `ColourHSV` instance.
+
+```c
+static char *kwlist[] = {"h", "s", "v", NULL};
+
+    int h = 0, s = 0, v = 0;
+
+    if (!PyArg_ParseTupleAndKeywords(args, kwds, "|iii", kwlist, &h, &s, &v))
+        return -1;
+```
+This part starts by defining what arguments the class is going to receive (`{"h", "s", "v", NULL}` the `NULL` is to terminate the array). Here it is the HSV values. Then, we parse the values and by saying `"|iii"` it tells the API that the values for `h`, `s`, & `v` are integers. If there is an error in this step, the program returns `-1`.
+
+Then it proceeds to convert the HSV values into RGB and stores them in 3 variables. The `sprintf()` allows for the conversion of the RGB values into a hex string and the code returns a 0.
 
 #### 4. Define the type object. [Reference](https://docs.python.org/3/extending/newtypes_tutorial.html#the-basics).
 
@@ -129,6 +144,28 @@ static PyMemberDef Colour_members[] = {
 };
 ```
 Every attribute here contains 5 elements: name, datatype, variable name, TODO, and its docstring. The `{NULL}` at the end marks the end of all attributes.
+
+#### 5. Add Module Initialization Code
+
+The next step is to allow Python to build the extension module and the class along with it. Add this code to `PyMODINIT_FUNC`:
+
+```c
+PyObject *m;
+
+if (PyType_Ready(&ColourHSVType) < 0)
+        return NULL;
+
+Py_INCREF(&ColourHSVType);
+
+m = PyModule_Create(&CColoursModule);
+    if (m == NULL)
+        return NULL;
+
+if (PyModule_AddObject(m, "ColourHSV", (PyObject *) &ColourHSVType) < 0) {
+        Py_DECREF(&ColourHSVType);
+        Py_DECREF(m);
+        return NULL;}
+```
 
 Look at [fields](https://docs.python.org/3/c-api/typeobj.html#type-structs) for more fields you can specify here.
 
