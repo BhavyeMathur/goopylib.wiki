@@ -1,3 +1,12 @@
+# WARNING
+
+This documentation is an archived version of the documentation for goopylib v1 which was written back when I was a far less capable programmers. Please find the docs for v2 (the library you should be using!) [here](https://goopylib.readthedocs.io/en/latest/index.html).
+
+---
+
+<br>
+<br>
+<br>
 # Documentation
 
 I have tried to make this documentation as comprehensive and easy to understand as I could. If there are any questions, feel free to mail me at the address provided in the footer or post an issue on the issues tab. 
